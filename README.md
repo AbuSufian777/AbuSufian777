@@ -20,14 +20,14 @@
 
 ---
 
-## 🚀 About Me
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" height="24"> About Me
 
-- 🎓 Studying **Computer Science and Engineering** at **United International University (UIU)**
-- 🏆 **SSC 2023** and **HSC 2025** — Science group, **GPA 5.00** in both
-- 💡 Learning programming and problem solving, building strong CS fundamentals
-- 🤖 Interested in **Artificial Intelligence, AGI and Generative AI**
-- 🛡️ Exploring **cybersecurity and ethical hacking**
-- 🌱 Currently learning: data structures, algorithms and modern AI tools
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f393/512.gif" width="20" height="20"> Studying **Computer Science and Engineering** at **United International University (UIU)**
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="20" height="20"> **SSC 2023** and **HSC 2025** — Science group, **GPA 5.00** in both
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" width="20" height="20"> Learning programming and problem solving, building strong CS fundamentals
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="20" height="20"> Interested in **Artificial Intelligence, AGI and Generative AI**
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e1/512.gif" width="20" height="20"> Exploring **cybersecurity and ethical hacking**
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f331/512.gif" width="20" height="20"> Currently learning: data structures, algorithms and modern AI tools
 
 ```bash
 $ whoami
@@ -40,7 +40,7 @@ $ mission
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 🛠️ Tech Stack
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0/512.gif" width="24" height="24"> Tech Stack
 
 <div align="center">
 
@@ -56,11 +56,11 @@ $ mission
 
 </div>
 
-## 🎯 Focus Areas
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.gif" width="24" height="24"> Focus Areas
 
 `Artificial Intelligence` · `Generative AI` · `Machine Learning` · `Cybersecurity` · `Ethical Hacking` · `Data Science` · `Problem Solving`
 
-## 📌 Featured Projects
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4cc/512.gif" width="24" height="24"> Featured Projects
 
 | Project | Description | Tech |
 |---|---|---|
@@ -73,7 +73,7 @@ $ mission
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 📜 Certifications
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4dc/512.gif" width="24" height="24"> Certifications
 
 | Certification | Issuer |
 |---|---|
@@ -84,7 +84,7 @@ $ mission
 | AI Fundamentals with IBM SkillsBuild | IBM |
 | Data Science Essentials with Python | Cisco |
 
-## 📊 GitHub Stats
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" width="24" height="24"> GitHub Stats
 
 <div align="center">
 
@@ -95,7 +95,7 @@ $ mission
 
 </div>
 
-## 🐍 Contribution Snake
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f40d/512.gif" width="24" height="24"> Contribution Snake
 
 <div align="center">
 
@@ -107,7 +107,7 @@ $ mission
 
 </div>
 
-## 💡 Quote
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" width="24" height="24"> Quote
 
 <div align="center">
 
