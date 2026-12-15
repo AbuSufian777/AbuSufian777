@@ -1,10 +1,10 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:B71C1C,100:FF1744&height=180&section=header&text=Abu%20Sufian&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20Student%20%7C%20AI%20and%20Cybersecurity&descAlignY=58&descSize=18)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:FF1744,50:FF5252,100:B71C1C&height=200&section=header&text=Abu%20Sufian&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20Student%20%7C%20AI%20and%20Cybersecurity&descAlignY=58&descSize=18)
 
 <div align="center">
 
 # Hi, I'm Abu Sufian <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF1744&center=true&vCenter=true&width=600&lines=CSE+Student+at+UIU;Aspiring+Software+Developer;Learning+AI%2C+AGI+%26+Cybersecurity;Building+projects+step+by+step)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF1744&center=true&vCenter=true&width=650&lines=SYSTEM+ONLINE;Welcome+to+my+digital+universe;CSE+Student+at+UIU;AI%2C+AGI+and+Cybersecurity+Explorer;Building+the+future%2C+one+commit+at+a+time)
 
 ### 🎓 CSE Student @ United International University · Dhaka, Bangladesh
 ### 💻 Aspiring Software Developer · 🤖 AI & AGI Enthusiast · 🛡️ Cybersecurity Learner
@@ -13,6 +13,8 @@
 [![GitHub](https://img.shields.io/badge/GitHub-AbuSufian777-B71C1C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbuSufian777)
 [![Facebook](https://img.shields.io/badge/Facebook-abu.sufian.0007-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/abu.sufian.0007)
 ![Profile Views](https://komarev.com/ghpvc/?username=AbuSufian777&style=for-the-badge&color=FF1744)
+
+`> ACCESS GRANTED — Welcome, visitor 👽`
 
 </div>
 
@@ -26,6 +28,15 @@
 - 🤖 Interested in **Artificial Intelligence, AGI and Generative AI**
 - 🛡️ Exploring **cybersecurity and ethical hacking**
 - 🌱 Currently learning: data structures, algorithms and modern AI tools
+
+```bash
+$ whoami
+> Abu Sufian — CSE Student @ UIU
+$ status
+> Learning AI, AGI and Cybersecurity...
+$ mission
+> Build. Learn. Secure. Repeat.
+```
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
@@ -80,6 +91,8 @@
 ![Abu Sufian's GitHub stats](https://github-readme-stats.vercel.app/api?username=AbuSufian777&show_icons=true&theme=radical&hide_border=true)
 ![GitHub Streak](https://streak-stats.demolab.com?user=AbuSufian777&theme=radical&hide_border=true)
 
+![Trophies](https://github-profile-trophy.vercel.app/?username=AbuSufian777&theme=radical&no-frame=true&no-bg=true&margin-w=4)
+
 </div>
 
 ## 🐍 Contribution Snake
@@ -110,4 +123,4 @@
 
 </div>
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:FF1744,100:B71C1C&height=100&section=footer)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:B71C1C,50:FF5252,100:FF1744&height=120&section=footer)
