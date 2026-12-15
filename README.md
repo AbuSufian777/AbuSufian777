@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Abu Sufian
+# Hi, I'm Abu Sufian <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=CSE+Student+at+UIU;Aspiring+Software+Developer;Learning+AI%2C+AGI+%26+Cybersecurity;Building+projects+step+by+step)
 
@@ -25,6 +25,8 @@
 - 🤖 Interested in **Artificial Intelligence, AGI and Generative AI**
 - 🛡️ Exploring **cybersecurity and ethical hacking**
 - 🌱 Currently learning: data structures, algorithms and modern AI tools
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🛠️ Tech Stack
 
@@ -54,6 +56,8 @@
 | [C Programming Practice](https://github.com/AbuSufian777/c-programming-practice) | Functions, loops, arrays and patterns from my SPL course | C |
 | [Python Mini Projects](https://github.com/AbuSufian777/python-mini-projects) | Calculator, guessing game, grade checker, password strength checker | Python |
 | [AI & Cybersecurity Learning](https://github.com/AbuSufian777/ai-cybersecurity-learning) | My roadmap and certifications in AI and cybersecurity | Markdown |
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 📜 Certifications
 
