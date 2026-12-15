@@ -12,7 +12,10 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abu--sufian--cse-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abu-sufian-cse/)
 [![GitHub](https://img.shields.io/badge/GitHub-AbuSufian777-B71C1C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbuSufian777)
 [![Facebook](https://img.shields.io/badge/Facebook-abu.sufian.0007-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/abu.sufian.0007)
-![Profile Views](https://komarev.com/ghpvc/?username=AbuSufian777&style=for-the-badge&color=FF1744)
+
+![Profile Views](https://komarev.com/ghpvc/?username=AbuSufian777&label=You%20are%20visitor%20number&color=FF1744&style=for-the-badge)
+[![GitHub followers](https://img.shields.io/github/followers/AbuSufian777?label=Followers&style=for-the-badge&color=B71C1C&logo=github)](https://github.com/AbuSufian777?tab=followers)
+[![GitHub stars](https://img.shields.io/github/stars/AbuSufian777?label=Total%20Stars&style=for-the-badge&color=FF1744&logo=github)](https://github.com/AbuSufian777?tab=repositories)
 
 `> ACCESS GRANTED — Welcome, visitor 👽`
 
@@ -104,6 +107,17 @@ $ mission
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/output/github-contribution-grid-snake.svg">
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/output/github-contribution-grid-snake.svg">
 </picture>
+
+</div>
+
+## 📖 Visitor Guestbook
+
+Thanks for visiting! Leave your name in my guestbook so I know you stopped by — your name and the date will be visible to everyone.
+
+<div align="center">
+
+[![Sign the Guestbook](https://img.shields.io/badge/✍️_Sign_the_Guestbook-FF1744?style=for-the-badge)](https://github.com/AbuSufian777/AbuSufian777/issues/new?title=Guestbook%3A+I+visited+your+profile!&body=Hi+Sufian!+I+visited+your+GitHub+profile.+%F0%9F%91%8B)
+[![View Guestbook](https://img.shields.io/badge/👀_View_Guestbook-B71C1C?style=for-the-badge)](https://github.com/AbuSufian777/AbuSufian777/issues?q=is%3Aissue+guestbook)
 
 </div>
 
