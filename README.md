@@ -21,6 +21,16 @@
 
 </div>
 
+<div align="center">
+
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f408/512.gif" width="80" height="80" alt="Animated cat">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f43e/512.gif" width="40" height="40" alt="Paw prints">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f408/512.gif" width="60" height="60" alt="Animated cat">
+
+![Cat Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FF1744&center=true&vCenter=true&width=600&lines=Meow!+I+guard+this+profile;Knocking+words+over...+oops!;Fixing+them+back%2C+do+not+worry;Welcome+to+Sufians+universe)
+
+</div>
+
 ---
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" height="24"> About Me
@@ -62,6 +72,20 @@ $ mission
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.gif" width="24" height="24"> Focus Areas
 
 `Artificial Intelligence` · `Generative AI` · `Machine Learning` · `Cybersecurity` · `Ethical Hacking` · `Data Science` · `Problem Solving`
+
+<div align="center">
+
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f431/512.gif" width="36" height="36" alt="Cat face">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f43e/512.gif" width="28" height="28" alt="Paw prints">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f431/512.gif" width="36" height="36" alt="Cat face">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f43e/512.gif" width="28" height="28" alt="Paw prints">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f431/512.gif" width="36" height="36" alt="Cat face">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f43e/512.gif" width="28" height="28" alt="Paw prints">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f431/512.gif" width="36" height="36" alt="Cat face">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f43e/512.gif" width="28" height="28" alt="Paw prints">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f431/512.gif" width="36" height="36" alt="Cat face">
+
+</div>
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4cc/512.gif" width="24" height="24"> Featured Projects
 
