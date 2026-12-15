@@ -77,12 +77,12 @@ $ mission
 
 | Certification | Issuer |
 |---|---|
-| Neo4j Certified Professional | Neo4j |
-| Ethical Hacker | Cisco |
-| FortiGate 7.6 Operator | Fortinet |
-| Neo4j & Generative AI Certification | Neo4j |
-| AI Fundamentals with IBM SkillsBuild | IBM |
-| Data Science Essentials with Python | Cisco |
+| Neo4j Certified Professional | [Neo4j](https://graphacademy.neo4j.com/) |
+| Ethical Hacker | [Cisco](https://www.netacad.com/) |
+| FortiGate 7.6 Operator | [Fortinet](https://training.fortinet.com/) |
+| Neo4j & Generative AI Certification | [Neo4j](https://graphacademy.neo4j.com/) |
+| AI Fundamentals with IBM SkillsBuild | [IBM](https://skillsbuild.org/) |
+| Data Science Essentials with Python | [Cisco](https://www.netacad.com/) |
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" width="24" height="24"> GitHub Stats
 
