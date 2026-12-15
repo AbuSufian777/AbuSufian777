@@ -1,3 +1,5 @@
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C9FF&height=180&section=header&text=Abu%20Sufian&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20Student%20%7C%20AI%20and%20Cybersecurity&descAlignY=58&descSize=18)
+
 <div align="center">
 
 # 👋 Hi, I'm Abu Sufian
@@ -73,6 +75,26 @@
 
 </div>
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/output/github-contribution-grid-snake.svg">
+</picture>
+
+</div>
+
+## 💡 Quote
+
+<div align="center">
+
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
+</div>
+
 ---
 
 <div align="center">
@@ -80,3 +102,5 @@
 ⭐️ *Learning every day, building step by step.*
 
 </div>
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:0A66C2&height=100&section=footer)
