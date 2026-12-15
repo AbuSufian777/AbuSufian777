@@ -118,7 +118,7 @@ $ mission
 ![Abu Sufian's GitHub stats](https://github-readme-stats.vercel.app/api?username=AbuSufian777&show_icons=true&theme=radical&hide_border=true)
 ![GitHub Streak](https://streak-stats.demolab.com?user=AbuSufian777&theme=radical&hide_border=true)
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=AbuSufian777&theme=radical&no-frame=true&no-bg=true&margin-w=4)
+![Trophies](https://github-trophies.vercel.app/?username=AbuSufian777&theme=radical)
 
 </div>
 
