@@ -1,17 +1,18 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C9FF&height=180&section=header&text=Abu%20Sufian&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20Student%20%7C%20AI%20and%20Cybersecurity&descAlignY=58&descSize=18)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:B71C1C,100:FF1744&height=180&section=header&text=Abu%20Sufian&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20Student%20%7C%20AI%20and%20Cybersecurity&descAlignY=58&descSize=18)
 
 <div align="center">
 
 # Hi, I'm Abu Sufian <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=CSE+Student+at+UIU;Aspiring+Software+Developer;Learning+AI%2C+AGI+%26+Cybersecurity;Building+projects+step+by+step)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF1744&center=true&vCenter=true&width=600&lines=CSE+Student+at+UIU;Aspiring+Software+Developer;Learning+AI%2C+AGI+%26+Cybersecurity;Building+projects+step+by+step)
 
 ### 🎓 CSE Student @ United International University · Dhaka, Bangladesh
 ### 💻 Aspiring Software Developer · 🤖 AI & AGI Enthusiast · 🛡️ Cybersecurity Learner
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abu--sufian--cse-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abu-sufian-cse/)
-[![GitHub](https://img.shields.io/badge/GitHub-AbuSufian777-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbuSufian777)
-![Profile Views](https://komarev.com/ghpvc/?username=AbuSufian777&style=for-the-badge&color=0A66C2)
+[![GitHub](https://img.shields.io/badge/GitHub-AbuSufian777-B71C1C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbuSufian777)
+[![Facebook](https://img.shields.io/badge/Facebook-abu.sufian.0007-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/abu.sufian.0007)
+![Profile Views](https://komarev.com/ghpvc/?username=AbuSufian777&style=for-the-badge&color=FF1744)
 
 </div>
 
@@ -52,6 +53,8 @@
 
 | Project | Description | Tech |
 |---|---|---|
+| [StudyMate — Smart Study Planner](https://github.com/AbuSufian777/studymate-smart-study-planner) | Study planner web app with tasks, Pomodoro timer, progress tracking and dark mode | HTML · CSS · JavaScript |
+| [Flappy Chicken](https://github.com/AbuSufian777/flappy-chicken-game) | Flappy Bird-style browser game with a chicken, built on Canvas | HTML · CSS · JavaScript |
 | [Student Management System](https://github.com/AbuSufian777/student-management-system) | CLI app to add/view/search/update/delete student records, saved in JSON | Python |
 | [C Programming Practice](https://github.com/AbuSufian777/c-programming-practice) | Functions, loops, arrays and patterns from my SPL course | C |
 | [Python Mini Projects](https://github.com/AbuSufian777/python-mini-projects) | Calculator, guessing game, grade checker, password strength checker | Python |
@@ -74,8 +77,8 @@
 
 <div align="center">
 
-![Abu Sufian's GitHub stats](https://github-readme-stats.vercel.app/api?username=AbuSufian777&show_icons=true&theme=tokyonight&hide_border=true)
-![GitHub Streak](https://streak-stats.demolab.com?user=AbuSufian777&theme=tokyonight&hide_border=true)
+![Abu Sufian's GitHub stats](https://github-readme-stats.vercel.app/api?username=AbuSufian777&show_icons=true&theme=radical&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=AbuSufian777&theme=radical&hide_border=true)
 
 </div>
 
@@ -95,7 +98,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 </div>
 
@@ -107,4 +110,4 @@
 
 </div>
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:0A66C2&height=100&section=footer)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:FF1744,100:B71C1C&height=100&section=footer)
