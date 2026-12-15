@@ -1,19 +1,71 @@
-# Hi, I'm Abu Sufian 👋
+<div align="center">
 
-CSE student at **United International University (UIU), Dhaka**, aspiring software developer interested in **AI, AGI and cybersecurity**.
+# 👋 Hi, I'm Abu Sufian
 
-- 🎓 SSC 2023 and HSC 2025, Science group, GPA 5.00 in both
-- 💻 Learning programming and problem solving with C, Python, C++ and JavaScript
-- 🤖 Interested in artificial intelligence, generative AI and cybersecurity
-- 📫 LinkedIn: https://www.linkedin.com/in/abu-sufian-cse/
+### 🎓 CSE Student @ United International University · Dhaka, Bangladesh
+### 💻 Aspiring Software Developer · 🤖 AI & AGI Enthusiast · 🛡️ Cybersecurity Learner
 
-## Skills
-Python · C · C++ · JavaScript · HTML · CSS · Artificial Intelligence · Generative AI · Machine Learning · Cybersecurity · Ethical Hacking · Data Science · Neo4j
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-abu--sufian--cse-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abu-sufian-cse/)
+[![GitHub](https://img.shields.io/badge/GitHub-AbuSufian777-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbuSufian777)
+![Profile Views](https://komarev.com/ghpvc/?username=AbuSufian777&style=for-the-badge&color=0A66C2)
 
-## Certifications
-- Neo4j Certified Professional — Neo4j
-- Ethical Hacker — Cisco
-- FortiGate 7.6 Operator — Fortinet
-- Neo4j & Generative AI Certification — Neo4j
-- AI Fundamentals with IBM SkillsBuild — IBM
-- Data Science Essentials with Python — Cisco
+</div>
+
+---
+
+## 🚀 About Me
+
+- 🎓 Studying **Computer Science and Engineering** at **United International University (UIU)**
+- 🏆 **SSC 2023** and **HSC 2025** — Science group, **GPA 5.00** in both
+- 💡 Learning programming and problem solving, building strong CS fundamentals
+- 🤖 Interested in **Artificial Intelligence, AGI and Generative AI**
+- 🛡️ Exploring **cybersecurity and ethical hacking**
+- 🌱 Currently learning: data structures, algorithms and modern AI tools
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+## 🎯 Focus Areas
+
+`Artificial Intelligence` · `Generative AI` · `Machine Learning` · `Cybersecurity` · `Ethical Hacking` · `Data Science` · `Problem Solving`
+
+## 📜 Certifications
+
+| Certification | Issuer |
+|---|---|
+| Neo4j Certified Professional | Neo4j |
+| Ethical Hacker | Cisco |
+| FortiGate 7.6 Operator | Fortinet |
+| Neo4j & Generative AI Certification | Neo4j |
+| AI Fundamentals with IBM SkillsBuild | IBM |
+| Data Science Essentials with Python | Cisco |
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![Abu Sufian's GitHub stats](https://github-readme-stats.vercel.app/api?username=AbuSufian777&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AbuSufian777&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+<div align="center">
+
+⭐️ *Learning every day, building step by step.*
+
+</div>
