@@ -23,11 +23,11 @@
 
 <div align="center">
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f408/512.gif" width="80" height="80" alt="Animated cat">
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f43e/512.gif" width="40" height="40" alt="Paw prints">
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f408/512.gif" width="60" height="60" alt="Animated cat">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f431/512.gif" width="70" height="70" alt="Cat"> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a5/512.gif" width="45" height="45" alt="Collision"> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f63c/512.gif" width="70" height="70" alt="Cat with wry smile"> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="40" height="40" alt="Sparkles"> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f63e/512.gif" width="70" height="70" alt="Pouting cat">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a8/512.gif" width="40" height="40" alt="Dash"> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f63a/512.gif" width="70" height="70" alt="Grinning cat"> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a5/512.gif" width="45" height="45" alt="Collision">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f431/512.gif" width="60" height="60" alt="Cat"> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f43e/512.gif" width="35" height="35" alt="Paw prints">
 
-![Cat Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FF1744&center=true&vCenter=true&width=600&lines=Meow!+I+guard+this+profile;Knocking+words+over...+oops!;Fixing+them+back%2C+do+not+worry;Welcome+to+Sufians+universe)
+![Cat Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FF1744&center=true&vCenter=true&width=600&lines=Meow!+The+cats+are+here;Play+fight+started!;Knocking+words+over...+oops!;Fixing+them+back%2C+do+not+worry;Welcome+to+Sufians+universe)
 
 </div>
 
