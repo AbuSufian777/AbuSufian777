@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Abu Sufian 👋
 
-<!--
-**AbuSufian777/AbuSufian777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE student at **United International University (UIU), Dhaka**, aspiring software developer interested in **AI, AGI and cybersecurity**.
 
-Here are some ideas to get you started:
+- 🎓 SSC 2023 and HSC 2025, Science group, GPA 5.00 in both
+- 💻 Learning programming and problem solving with C, Python, C++ and JavaScript
+- 🤖 Interested in artificial intelligence, generative AI and cybersecurity
+- 📫 LinkedIn: https://www.linkedin.com/in/abu-sufian-cse/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python · C · C++ · JavaScript · HTML · CSS · Artificial Intelligence · Generative AI · Machine Learning · Cybersecurity · Ethical Hacking · Data Science · Neo4j
+
+## Certifications
+- Neo4j Certified Professional — Neo4j
+- Ethical Hacker — Cisco
+- FortiGate 7.6 Operator — Fortinet
+- Neo4j & Generative AI Certification — Neo4j
+- AI Fundamentals with IBM SkillsBuild — IBM
+- Data Science Essentials with Python — Cisco
