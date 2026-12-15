@@ -2,6 +2,8 @@
 
 # 👋 Hi, I'm Abu Sufian
 
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=CSE+Student+at+UIU;Aspiring+Software+Developer;Learning+AI%2C+AGI+%26+Cybersecurity;Building+projects+step+by+step)
+
 ### 🎓 CSE Student @ United International University · Dhaka, Bangladesh
 ### 💻 Aspiring Software Developer · 🤖 AI & AGI Enthusiast · 🛡️ Cybersecurity Learner
 
@@ -42,6 +44,15 @@
 
 `Artificial Intelligence` · `Generative AI` · `Machine Learning` · `Cybersecurity` · `Ethical Hacking` · `Data Science` · `Problem Solving`
 
+## 📌 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [Student Management System](https://github.com/AbuSufian777/student-management-system) | CLI app to add/view/search/update/delete student records, saved in JSON | Python |
+| [C Programming Practice](https://github.com/AbuSufian777/c-programming-practice) | Functions, loops, arrays and patterns from my SPL course | C |
+| [Python Mini Projects](https://github.com/AbuSufian777/python-mini-projects) | Calculator, guessing game, grade checker, password strength checker | Python |
+| [AI & Cybersecurity Learning](https://github.com/AbuSufian777/ai-cybersecurity-learning) | My roadmap and certifications in AI and cybersecurity | Markdown |
+
 ## 📜 Certifications
 
 | Certification | Issuer |
@@ -58,7 +69,7 @@
 <div align="center">
 
 ![Abu Sufian's GitHub stats](https://github-readme-stats.vercel.app/api?username=AbuSufian777&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AbuSufian777&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=AbuSufian777&theme=tokyonight&hide_border=true)
 
 </div>
 
