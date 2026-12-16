@@ -10,7 +10,7 @@
       <stop offset="0.65" stop-color="#0d1117"/>
       <stop offset="1" stop-color="#1a0508"/>
     </linearGradient>
-    <pattern id="squares" width="12" height="72" patternUnits="userSpaceOnUse">
+    <pattern id="squares" x="26" y="66" width="12" height="72" patternUnits="userSpaceOnUse">
       <rect y="0" width="10" height="10" rx="2" fill="#ff1744"/>
       <rect y="24" width="10" height="10" rx="2" fill="#ff8a80"/>
       <rect y="48" width="10" height="10" rx="2" fill="#ffffff"/>
