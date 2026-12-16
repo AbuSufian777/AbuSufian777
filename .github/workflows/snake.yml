@@ -20,8 +20,10 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#ffffff&color_dots=#ebedf0,#ffb3ba,#ff6b7a,#e01e2b,#8f0f1d
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#ffffff&color_dots=#161b22,#5f0f16,#a4131f,#e01e2b,#ff4d5e
+            dist/github-contribution-grid-snake.svg?color_snake=#ffffff&color_dots=#fda4af,#fb7185,#f43f5e,#be123c,#881337
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#ffffff&color_dots=#7f1d1d,#a4131f,#e01e2b,#ff4d5e,#ffb3ba
+      - name: leave a red trail where the snake eats
+        run: sed -i 's/,100%{fill:var(--ce)}/,100%{fill:#ff2a3c}/g' dist/github-contribution-grid-snake-dark.svg && sed -i 's/,100%{fill:var(--ce)}/,100%{fill:#e11d48}/g' dist/github-contribution-grid-snake.svg
       - name: push github-contribution-grid-snake.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
