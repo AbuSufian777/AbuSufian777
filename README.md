@@ -1,4 +1,8 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:FF1744,50:FF5252,100:B71C1C&height=200&section=header&text=Abu%20Sufian&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20Student%20%7C%20AI%20and%20Cybersecurity&descAlignY=58&descSize=18)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img alt="ABU SUFIAN — contribution squares lighting up" src="assets/hero-dark.svg" width="100%">
+</picture>
 
 <div align="center">
 
@@ -33,6 +37,20 @@
 
 ---
 
+<div align="center">
+
+<img src="assets/pixel-cat.svg" width="300" alt="Pixel cat — my profile photo turning into pixels">
+
+<sub>🐱 My profile photo, rebuilt pixel by pixel — watch it assemble</sub>
+
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-card-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/about-card-light.svg">
+  <img alt="About Me card building itself" src="assets/about-card-dark.svg" width="100%">
+</picture>
+
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" height="24"> About Me
 
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f393/512.gif" width="20" height="20"> Studying **Computer Science and Engineering** at **United International University (UIU)**
@@ -52,6 +70,12 @@ $ mission
 ```
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-card-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/skills-card-light.svg">
+  <img alt="Skills card building itself" src="assets/skills-card-dark.svg" width="100%">
+</picture>
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0/512.gif" width="24" height="24"> Tech Stack
 
@@ -86,6 +110,12 @@ $ mission
 <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f431/512.gif" width="36" height="36" alt="Cat face">
 
 </div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-card-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/projects-card-light.svg">
+  <img alt="Featured Projects card assembling itself" src="assets/projects-card-dark.svg" width="100%">
+</picture>
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4cc/512.gif" width="24" height="24"> Featured Projects
 
