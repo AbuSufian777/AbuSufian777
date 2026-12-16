@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" role="img" aria-label="About Me. Abu Sufian, CSE Student at UIU, Dhaka. Studying Computer Science and Engineering at United International University. SSC 2023 and HSC 2025, Science group, GPA 5.00 in both. Learning programming and problem solving, building strong CS fundamentals. Interested in Artificial Intelligence, AGI and Generative AI. Exploring cybersecurity and ethical hacking. Currently learning data structures, algorithms and modern AI tools. Mission: Build. Learn. Secure. Repeat.">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b71c1c"/>
+      <stop offset="0.55" stop-color="#ff1744"/>
+      <stop offset="1" stop-color="#ff8a80"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.65" stop-color="#fff5f5"/>
+      <stop offset="1" stop-color="#ffebee"/>
+    </linearGradient>
+    <pattern id="squares" width="12" height="72" patternUnits="userSpaceOnUse">
+      <rect y="0" width="10" height="10" rx="2" fill="#ff1744"/>
+      <rect y="24" width="10" height="10" rx="2" fill="#ff8a80"/>
+      <rect y="48" width="10" height="10" rx="2" fill="#b71c1c"/>
+    </pattern>
+    <style>
+      text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 19.5px; }
+      .line { opacity: 0; animation: in .5s ease forwards; }
+      .cursor { animation: blink 1.1s steps(1) 3s infinite; }
+      @keyframes in { from { opacity: 0; transform: translateX(-10px); } to { opacity: 1; transform: translateX(0); } }
+      @keyframes blink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="898" height="538" rx="16" fill="url(#bg)" stroke="#ff1744" stroke-opacity="0.45"/>
+  <path d="M1 17 Q1 1 17 1 H883 Q899 1 899 17 V43 H1 Z" fill="#ffebee"/>
+  <line x1="1" y1="43" x2="899" y2="43" stroke="url(#accent)" stroke-width="2"/>
+  <circle cx="36" cy="22" r="7" fill="#ff1744"/>
+  <circle cx="62" cy="22" r="7" fill="#ffffff" stroke="#d0d7de"/>
+  <circle cx="88" cy="22" r="7" fill="#8b949e"/>
+  <rect x="812" y="16" width="12" height="12" rx="2" fill="#ff8a80"/>
+  <rect x="832" y="16" width="12" height="12" rx="2" fill="#ff1744"/>
+  <rect x="852" y="16" width="12" height="12" rx="2" fill="#b71c1c"/>
+  <rect x="26" y="66" width="12" height="444" fill="url(#squares)"/>
+  <text class="line" style="animation-delay:.1s" x="64" y="86"><tspan fill="#ff1744" font-weight="700">$</tspan><tspan fill="#1f2328" font-weight="700"> whoami</tspan></text>
+  <text class="line" style="animation-delay:.3s" x="64" y="117"><tspan fill="#ff1744" font-weight="700">&gt;</tspan><tspan fill="#b71c1c" font-weight="700"> Abu Sufian</tspan><tspan fill="#57606a"> — CSE Student @ UIU, </tspan><tspan fill="#ff1744" font-weight="700">Dhaka</tspan></text>
+  <text class="line" style="animation-delay:.5s" x="64" y="148"><tspan fill="#ff1744" font-weight="700">&gt;</tspan><tspan fill="#57606a"> Studying </tspan><tspan fill="#1f2328" font-weight="700">Computer Science and Engineering</tspan></text>
+  <text class="line" style="animation-delay:.7s" x="64" y="179"><tspan fill="#ff1744" font-weight="700">&gt;</tspan><tspan fill="#57606a"> at </tspan><tspan fill="#b71c1c" font-weight="700">United International University (UIU)</tspan></text>
+  <text class="line" style="animation-delay:.95s" x="64" y="216"><tspan fill="#ff1744" font-weight="700">$</tspan><tspan fill="#1f2328" font-weight="700"> education</tspan></text>
+  <text class="line" style="animation-delay:1.15s" x="64" y="247"><tspan fill="#ff1744" font-weight="700">&gt;</tspan><tspan fill="#1f2328" font-weight="700"> SSC 2023</tspan><tspan fill="#57606a"> and </tspan><tspan fill="#1f2328" font-weight="700">HSC 2025</tspan><tspan fill="#57606a"> — Science group, </tspan><tspan fill="#ff1744" font-weight="700">GPA 5.00</tspan><tspan fill="#57606a"> in both</tspan></text>
+  <text class="line" style="animation-delay:1.4s" x="64" y="284"><tspan fill="#ff1744" font-weight="700">$</tspan><tspan fill="#1f2328" font-weight="700"> status</tspan></text>
+  <text class="line" style="animation-delay:1.6s" x="64" y="315"><tspan fill="#ff1744" font-weight="700">&gt;</tspan><tspan fill="#57606a"> Learning programming and problem solving,</tspan></text>
+  <text class="line" style="animation-delay:1.75s" x="64" y="346"><tspan fill="#ff1744" font-weight="700">&gt;</tspan><tspan fill="#57606a"> building strong </tspan><tspan fill="#1f2328" font-weight="700">CS fundamentals</tspan></text>
+  <text class="line" style="animation-delay:1.9s" x="64" y="377"><tspan fill="#ff1744" font-weight="700">&gt;</tspan><tspan fill="#57606a"> Interested in </tspan><tspan fill="#ff1744" font-weight="700">Artificial Intelligence</tspan><tspan fill="#57606a">, </tspan><tspan fill="#b71c1c" font-weight="700">AGI</tspan><tspan fill="#57606a"> and </tspan><tspan fill="#1f2328" font-weight="700">Generative AI</tspan></text>
+  <text class="line" style="animation-delay:2.05s" x="64" y="408"><tspan fill="#ff1744" font-weight="700">&gt;</tspan><tspan fill="#57606a"> Exploring </tspan><tspan fill="#1f2328" font-weight="700">cybersecurity</tspan><tspan fill="#57606a"> and </tspan><tspan fill="#ff1744" font-weight="700">ethical hacking</tspan></text>
+  <text class="line" style="animation-delay:2.2s" x="64" y="439"><tspan fill="#ff1744" font-weight="700">&gt;</tspan><tspan fill="#57606a"> Currently learning: </tspan><tspan fill="#b71c1c" font-weight="700">data structures</tspan><tspan fill="#57606a">, </tspan><tspan fill="#1f2328" font-weight="700">algorithms</tspan><tspan fill="#57606a"> and </tspan><tspan fill="#ff1744" font-weight="700">modern AI tools</tspan></text>
+  <text class="line" style="animation-delay:2.45s" x="64" y="476"><tspan fill="#ff1744" font-weight="700">$</tspan><tspan fill="#1f2328" font-weight="700"> mission</tspan></text>
+  <text class="line" style="animation-delay:2.65s" x="64" y="507"><tspan fill="#ff1744" font-weight="700">&gt;</tspan><tspan fill="#1f2328" font-weight="700"> Build.</tspan><tspan fill="#ff5252" font-weight="700"> Learn.</tspan><tspan fill="#ff1744" font-weight="700"> Secure.</tspan><tspan fill="#b71c1c" font-weight="700"> Repeat.</tspan></text>
+  <rect class="cursor" x="440" y="489" width="11" height="20" fill="#ff1744"/>
+</svg>
