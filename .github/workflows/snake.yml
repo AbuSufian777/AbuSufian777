@@ -22,8 +22,35 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=#ffffff&color_dots=#fda4af,#fb7185,#f43f5e,#be123c,#881337
             dist/github-contribution-grid-snake-dark.svg?color_snake=#ffffff&color_dots=#7f1d1d,#a4131f,#e01e2b,#ff4d5e,#ffb3ba
-      - name: leave a red trail where the snake eats
-        run: sudo sed -i 's/,100%{fill:var(--ce)}/,100%{fill:#ff2a3c}/g' dist/github-contribution-grid-snake-dark.svg && sudo sed -i 's/,100%{fill:var(--ce)}/,100%{fill:#e11d48}/g' dist/github-contribution-grid-snake.svg
+      - name: leave a red trail and grow the snake as it eats
+        run: |
+          sudo python3 - <<'PY'
+          import pathlib, re
+          for name, trail in [("github-contribution-grid-snake.svg", "#e11d48"), ("github-contribution-grid-snake-dark.svg", "#ff2a3c")]:
+              path = pathlib.Path("dist") / name
+              svg = path.read_text()
+              svg = svg.replace(",100%{fill:var(--ce)}", ",100%{fill:" + trail + "}")
+              eat_match = re.search(r"([\d.]+)%,100%\{fill:" + re.escape(trail) + r"\}", svg)
+              segments = re.findall(r'<rect class="s s\d+"[^>]*/>', svg)
+              duration_match = re.search(r"animation:none linear (\d+)ms", svg) or re.search(r"animation:none (\d+)ms linear", svg)
+              if eat_match and segments and duration_match:
+                  eat = float(eat_match.group(1))
+                  duration = int(duration_match.group(1))
+                  last = segments[-1]
+                  tail = re.search(r'class="s (s\d+)"', last).group(1)
+                  css = ""
+                  extra = ""
+                  for k in range(1, 5):
+                      delay = int(duration * 0.01 * k)
+                      start = eat + (k - 1) * 1.0
+                      end = eat + k * 1.0
+                      css += f"@keyframes grow{k}{{0%,{start:.2f}%{{opacity:0}}{end:.2f}%,100%{{opacity:1}}}}"
+                      style = f"opacity:0;animation-name:{tail},grow{k};animation-duration:{duration}ms,{duration}ms;animation-delay:{delay}ms,0ms;animation-timing-function:linear,linear;animation-iteration-count:infinite,infinite"
+                      extra += last.replace("/>", f' style="{style}"/>')
+                  svg = svg.replace("</style>", css + "</style>", 1)
+                  svg = svg.replace("</svg>", extra + "</svg>", 1)
+              path.write_text(svg)
+          PY
       - name: push github-contribution-grid-snake.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
