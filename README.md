@@ -50,7 +50,7 @@
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="20" height="20"> **SSC 2023** and **HSC 2025** — Science group, **GPA 5.00** in both
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" width="20" height="20"> Learning programming and problem solving, building strong CS fundamentals
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="20" height="20"> Interested in **Artificial Intelligence, AGI and Generative AI**
-- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e1/512.gif" width="20" height="20"> Exploring **cybersecurity and ethical hacking**
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f512/512.gif" width="20" height="20"> Exploring **cybersecurity and ethical hacking**
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f331/512.gif" width="20" height="20"> Currently learning: data structures, algorithms and modern AI tools
 
 <picture>
