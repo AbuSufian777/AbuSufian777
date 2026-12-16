@@ -37,17 +37,13 @@ jobs:
                   eat = float(eat_match.group(1))
                   duration = int(duration_match.group(1))
                   last = segments[-1]
-                  tail = re.search(r'class="s (s\d+)"', last).group(1)
-                  css = ""
                   extra = ""
                   for k in range(1, 5):
-                      delay = int(duration * 0.01 * k)
-                      start = eat + (k - 1) * 1.0
-                      end = eat + k * 1.0
-                      css += f"@keyframes grow{k}{{0%,{start:.2f}%{{opacity:0}}{end:.2f}%,100%{{opacity:1}}}}"
-                      style = f"opacity:0;animation-name:{tail},grow{k};animation-duration:{duration}ms,{duration}ms;animation-delay:{delay}ms,0ms;animation-timing-function:linear,linear;animation-iteration-count:infinite,infinite"
-                      extra += last.replace("/>", f' style="{style}"/>')
-                  svg = svg.replace("</style>", css + "</style>", 1)
+                      delay = int(duration * 0.015 * k)
+                      start = (eat + (k - 1) * 1.0) / 100
+                      end = (eat + k * 1.0) / 100
+                      animate = f'<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;{start:.4f};{end:.4f};1" dur="{duration}ms" repeatCount="indefinite"/>'
+                      extra += last.replace("/>", f' opacity="0" style="animation-delay:{delay}ms">{animate}</rect>')
                   svg = svg.replace("</svg>", extra + "</svg>", 1)
               path.write_text(svg)
           PY
