@@ -37,13 +37,6 @@
 
 ---
 
-<div align="center">
-
-<img src="assets/pixel-cat.svg" width="300" alt="Pixel cat — my profile photo turning into pixels">
-
-<sub>🐱 My profile photo, rebuilt pixel by pixel — watch it assemble</sub>
-
-</div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/about-card-dark.svg">
