@@ -38,26 +38,12 @@
 ---
 
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/about-card-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/about-card-light.svg">
-  <img alt="About Me card building itself" src="assets/about-card-dark.svg" width="100%">
-</picture>
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" height="24"> About Me  
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" height="24"> About Me
+<picture>  
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-terminal-dark.svg">  
+  <source media="(prefers-color-scheme: light)" srcset="assets/about-terminal-light.svg">  <img alt="About Me terminal: Abu Sufian, CSE Student at UIU, Dhaka. SSC 2023 and HSC 2025, GPA 5.00 in both. Learning programming, AI, AGI, cybersecurity and ethical hacking. Mission: Build. Learn. Secure. Repeat." src="assets/about-terminal-dark.svg" width="100%"></picture>
 
-- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f393/512.gif" width="20" height="20"> Studying **Computer Science and Engineering** at **United International University (UIU)**
-- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="20" height="20"> **SSC 2023** and **HSC 2025** — Science group, **GPA 5.00** in both
-- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" width="20" height="20"> Learning programming and problem solving, building strong CS fundamentals
-- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="20" height="20"> Interested in **Artificial Intelligence, AGI and Generative AI**
-- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f512/512.gif" width="20" height="20"> Exploring **cybersecurity and ethical hacking**
-- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f331/512.gif" width="20" height="20"> Currently learning: data structures, algorithms and modern AI tools
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">  
-  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">  
-  <img alt="$ whoami — Abu Sufian, CSE Student @ UIU. $ status — Learning AI, AGI and Cybersecurity... $ mission — Build. Learn. Secure. Repeat." src="assets/terminal-dark.svg" width="100%"></picture>
-                                                                                                                                                        
                                                                                                                                                           
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
@@ -77,7 +63,7 @@
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
