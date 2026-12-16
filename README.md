@@ -53,14 +53,12 @@
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e1/512.gif" width="20" height="20"> Exploring **cybersecurity and ethical hacking**
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f331/512.gif" width="20" height="20"> Currently learning: data structures, algorithms and modern AI tools
 
-```bash
-$ whoami
-> Abu Sufian — CSE Student @ UIU
-$ status
-> Learning AI, AGI and Cybersecurity...
-$ mission
-> Build. Learn. Secure. Repeat.
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">  
+  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">  
+  <img alt="$ whoami — Abu Sufian, CSE Student @ UIU. $ status — Learning AI, AGI and Cybersecurity... $ mission — Build. Learn. Secure. Repeat." src="assets/terminal-dark.svg" width="100%"></picture>
+                                                                                                                                                        
+                                                                                                                                                          
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
