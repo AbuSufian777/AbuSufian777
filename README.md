@@ -98,6 +98,12 @@
 
 | Project | Description | Tech |
 |---|---|---|
+| [LinkShield BD](https://github.com/AbuSufian777/linkshield-bd) | Phishing/scam link checker with QR scanning, 8 languages and an Android APK | JavaScript, HTML, CSS |
+| [ShieldFlow Agent](https://github.com/AbuSufian777/shieldflow-agent) | n8n scam-link guard, smart appointment reminder and daily digest health-check agent | n8n, JSON |
+| [GameLoot BD](https://github.com/AbuSufian777/gameloot-bd) | Free games tracker | JavaScript |
+| [Memory Card Game](https://github.com/AbuSufian777/memory-card-game) | Memory matching card game | JavaScript |
+| [Gift Card Maker](https://github.com/AbuSufian777/gift-card-maker) | Create and customise gift cards in the browser | JavaScript |
+| [Typing Speed Test](https://github.com/AbuSufian777/typing-speed-test) | Measure typing speed and accuracy | JavaScript |
 | [StudyMate — Smart Study Planner](https://github.com/AbuSufian777/studymate-smart-study-planner) | Study planner web app with tasks, Pomodoro timer, progress tracking and dark mode | HTML · CSS · JavaScript |
 | [Flappy Chicken](https://github.com/AbuSufian777/flappy-chicken-game) | Flappy Bird-style browser game with a chicken, built on Canvas | HTML · CSS · JavaScript |
 | [Student Management System](https://github.com/AbuSufian777/student-management-system) | CLI app to add/view/search/update/delete student records, saved in JSON | Python |
