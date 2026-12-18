@@ -181,3 +181,5 @@ Paste in a suspicious link and it gives you a risk score from 0–100 with the r
 👉 **[Try LinkShield BD live](https://abusufian777.github.io/linkshield-bd/)** — no sign-up, just paste a link and check it.
 
 💻 **[Peek at the code on GitHub](https://github.com/AbuSufian777/linkshield-bd)** — have a read, fork it, or give it a star if it saves you (or your ammu and abbu!) from one dodgy link. That is exactly what it is for. 🛡️
+
+✨ **New:** got the whole dodgy SMS, not just the link? Paste the full message into the **scam SMS analyser** and it will pull out every link, check them, and call out the pressure tricks (“today only!”, “account blocked!”) too. And if your family group chat is full of suspicious links, the **bulk check** takes up to 20 at once, sorts them riskiest-first, and gives you a downloadable report to warn everyone in one go. 📩
