@@ -169,3 +169,15 @@ Thanks for visiting! Leave your name in my guestbook so I know you stopped by �
 </div>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=0:B71C1C,50:FF5252,100:FF1744&height=120&section=footer)
+
+---
+
+## 🛡️ LinkShield BD — check a link before you tap it
+
+You know those “free bKash bonus”, “scholarship” and “verify your account” links that keep landing in Messenger and WhatsApp? I got tired of watching friends and family nearly fall for them, so I built **LinkShield BD** to give everyone a quick second opinion before they tap. 🐱
+
+Paste in a suspicious link and it gives you a risk score from 0–100 with the reasons in plain words — fake bKash/Nagad-style domains, look-alike spellings, shortened links, dodgy downloads and QR codes included. There is a password strength checker and generator in there too, plus a handy encode/decode toolkit. Best of all, it speaks both English and Bangla, and everything runs right in your browser, so nothing you type is sent off to a server.
+
+👉 **[Try LinkShield BD live](https://abusufian777.github.io/linkshield-bd/)** — no sign-up, just paste a link and check it.
+
+💻 **[Peek at the code on GitHub](https://github.com/AbuSufian777/linkshield-bd)** — have a read, fork it, or give it a star if it saves you (or your ammu and abbu!) from one dodgy link. That is exactly what it is for. 🛡️
