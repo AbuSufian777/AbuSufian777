@@ -1241,7 +1241,7 @@
 <rect x="1141" y="173" width="15" height="15" rx="3" fill="#ff8a80" opacity="0.12"><animate attributeName="opacity" values="0.12;1;1;0.35;1" keyTimes="0;0.08;0.75;0.88;1" dur="7s" begin="6.3s" repeatCount="indefinite"/></rect>
 <rect x="1065" y="192" width="15" height="15" rx="3" fill="#7f1d1d" opacity="0.12"><animate attributeName="opacity" values="0.12;1;1;0.35;1" keyTimes="0;0.08;0.75;0.88;1" dur="7s" begin="6.345s" repeatCount="indefinite"/></rect>
 <rect x="1141" y="192" width="15" height="15" rx="3" fill="#7f1d1d" opacity="0.12"><animate attributeName="opacity" values="0.12;1;1;0.35;1" keyTimes="0;0.08;0.75;0.88;1" dur="7s" begin="6.39s" repeatCount="indefinite"/></rect>
-<text x="600" y="258" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" fill="#24292f">CSE Student @ UIU · Dhaka, Bangladesh</text>
+<text x="600" y="258" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" fill="#24292f">CSE Student / Open Learner · Dhaka, Bangladesh</text>
 <text x="600" y="302" text-anchor="middle" font-family="Consolas,monospace" font-size="24" fill="#ff5252">AI · AGI · Cybersecurity · Building the future, one commit at a time</text>
 <rect x="300" y="326" width="600" height="10" rx="5" fill="#d8dde3"/>
 <rect x="300" y="326" width="0" height="10" rx="5" fill="#ff1744"><animate attributeName="width" values="0;600;600;0" keyTimes="0;0.55;0.9;1" dur="7s" repeatCount="indefinite"/></rect>
