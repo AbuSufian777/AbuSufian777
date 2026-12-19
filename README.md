@@ -8,9 +8,9 @@
 
 # Hi, I'm Abu Sufian <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF1744&center=true&vCenter=true&width=650&lines=SYSTEM+ONLINE;Welcome+to+my+digital+universe;CSE+Student+at+UIU;AI%2C+AGI+and+Cybersecurity+Explorer;Building+the+future%2C+one+commit+at+a+time)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF1744&center=true&vCenter=true&width=650&lines=SYSTEM+ONLINE;Welcome+to+my+digital+universe;CSE+Student+%2F+Open+Learner;AI%2C+AGI+and+Cybersecurity+Explorer;Building+the+future%2C+one+commit+at+a+time)
 
-### 🎓 CSE Student @ United International University · Dhaka, Bangladesh
+### 🎓 CSE student / Open Learner · Dhaka, Bangladesh
 ### 💻 Aspiring Software Developer · 🤖 AI & AGI Enthusiast · 🛡️ Cybersecurity Learner
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abu--sufian--cse-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abu-sufian-cse/)
@@ -42,7 +42,7 @@
 
 <picture>  
   <source media="(prefers-color-scheme: dark)" srcset="assets/about-terminal-dark.svg">  
-  <source media="(prefers-color-scheme: light)" srcset="assets/about-terminal-light.svg">  <img alt="About Me terminal: Abu Sufian, CSE Student at UIU, Dhaka. SSC 2023 and HSC 2025, GPA 5.00 in both. Learning programming, AI, AGI, cybersecurity and ethical hacking. Mission: Build. Learn. Secure. Repeat." src="assets/about-terminal-dark.svg" width="100%"></picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/about-terminal-light.svg">  <img alt="About Me terminal: Abu Sufian, CSE student / Open Learner, Dhaka. SSC 2023 and HSC 2025, GPA 5.00 in both. Learning programming, AI, AGI, cybersecurity and ethical hacking. Mission: Build. Learn. Secure. Repeat." src="assets/about-terminal-dark.svg" width="100%"></picture>
 
                                                                                                                                                           
 
