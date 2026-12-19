@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="264" viewBox="0 0 900 264" role="img" aria-label="$ whoami, Abu Sufian — CSE Student @ UIU. $ status, Learning AI, AGI and Cybersecurity... $ mission, Build. Learn. Secure. Repeat.">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="264" viewBox="0 0 900 264" role="img" aria-label="$ whoami, Abu Sufian — CSE Student / Open Learner. $ status, Learning AI, AGI and Cybersecurity... $ mission, Build. Learn. Secure. Repeat.">
   <defs>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#b71c1c"/>
@@ -42,7 +42,7 @@
     <rect x="26" y="226" width="10" height="10" rx="2" fill="#b71c1c"/>
   </g>
   <text class="line d1" x="64" y="84"><tspan fill="#ff1744" font-weight="700">$</tspan><tspan fill="#1f2328" font-weight="700"> whoami</tspan></text>
-  <text class="line d2" x="64" y="114"><tspan fill="#ff1744" font-weight="700">&gt;</tspan><tspan fill="#b71c1c" font-weight="700"> Abu Sufian</tspan><tspan fill="#57606a"> — CSE Student @ UIU</tspan></text>
+  <text class="line d2" x="64" y="114"><tspan fill="#ff1744" font-weight="700">&gt;</tspan><tspan fill="#b71c1c" font-weight="700"> Abu Sufian</tspan><tspan fill="#57606a"> — CSE Student / Open Learner</tspan></text>
   <text class="line d3" x="64" y="150"><tspan fill="#ff1744" font-weight="700">$</tspan><tspan fill="#1f2328" font-weight="700"> status</tspan></text>
   <text class="line d4" x="64" y="180"><tspan fill="#ff1744" font-weight="700">&gt;</tspan><tspan fill="#57606a"> Learning </tspan><tspan fill="#ff1744" font-weight="700">AI</tspan><tspan fill="#57606a">, </tspan><tspan fill="#b71c1c" font-weight="700">AGI</tspan><tspan fill="#57606a"> and </tspan><tspan fill="#1f2328" font-weight="700">Cybersecurity</tspan><tspan fill="#ff5252">...</tspan></text>
   <text class="line d5" x="64" y="216"><tspan fill="#ff1744" font-weight="700">$</tspan><tspan fill="#1f2328" font-weight="700"> mission</tspan></text>
