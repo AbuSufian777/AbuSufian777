@@ -1,13 +1,10 @@
-<img src="assets/hero.gif" width="900" alt="ABU SUFIAN — CSE Student, Open Learner, Dhaka. AI, AGI, Cybersecurity. Build, Learn, Secure">
+<img src="assets/hero.gif" width="900" alt="ABU SUFIAN — CSE Student, Open Learner, Dhaka. AI, AGI, Cybersecurity. Small tools, real impact">
 
 <div align="center">
 
-<img src="assets/typing.gif" width="900" alt="SYSTEM ONLINE — CSE Student, Open Learner, AI AGI and Cybersecurity, one commit at a time">
+<img src="assets/typing.gif" width="900" alt="Welcome to my terminal — building small, useful tools. Check a link before you tap">
 
-### 🎓 CSE Student
-### 🌐 Open Learner · 📍 Dhaka, Bangladesh
-### 💻 Aspiring Software Developer
-### 🤖 Agentic AI & AGI · 🛡️ Cybersecurity
+<img src="assets/identity.gif" width="900" alt="CSE Student. Open Learner, Dhaka, Bangladesh. Aspiring Software Developer. Agentic AI and AGI, Cybersecurity">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abu--sufian--cse-B71C1C?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abu-sufian-cse/)
 [![GitHub](https://img.shields.io/badge/GitHub-AbuSufian777-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbuSufian777)
@@ -20,8 +17,6 @@
 [![Followers](https://img.shields.io/github/followers/AbuSufian777?label=Followers&style=for-the-badge&color=B71C1C&logo=github)](https://github.com/AbuSufian777?tab=followers)
 [![Stars](https://img.shields.io/github/stars/AbuSufian777?label=Total%20Stars&style=for-the-badge&color=FF1744&logo=github)](https://github.com/AbuSufian777?tab=repositories)
 
-`> ACCESS GRANTED — Welcome, visitor 👽`
-
 **[About](#-about-me) · [Focus](#-focus-areas) · [Projects](#-featured-projects) · [Tech](#-tech-stack) · [Certificates](#-certifications) · [Stats](#-github-stats) · [Guestbook](#-visitor-guestbook)**
 
 </div>
@@ -30,7 +25,7 @@
 
 ## 🚀 About Me
 
-<img src="assets/about.gif" width="900" alt="About Me terminal: CSE student, Open Learner, white-cat guardian. Build, Learn, Secure, Repeat. Projects: CatLink Guard and ASCII Christmas Tree">
+<img src="assets/about.gif" width="900" alt="About Me terminal: CSE student, Open Learner, white-cat guardian. Mission: turn ideas into useful, secure tools. Projects: CatLink Guard and ASCII Christmas Tree">
 
 ## 🎯 Focus Areas
 
@@ -44,8 +39,8 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| **[CatLink Guard](https://github.com/AbuSufian777/linkshield-bd)** | Phishing/scam link checker with QR scanning, 8 languages and an Android APK — [▶ live demo](https://abusufian777.github.io/linkshield-bd/) · [⬇ APK](https://github.com/AbuSufian777/linkshield-bd/releases/latest/download/CatLink-Guard.apk) | JavaScript, HTML, CSS |
-| **[3D ASCII Christmas Tree](https://github.com/AbuSufian777/ascii-christmas-tree)** | Rotating 3D ASCII Christmas tree in red, white and black — [▶ live demo](https://abusufian777.github.io/ascii-christmas-tree/) plus a Python terminal version | JavaScript, Python |
+| **[CatLink Guard](https://github.com/AbuSufian777/linkshield-bd)** | [▶ live demo](https://abusufian777.github.io/linkshield-bd/) · [⬇ APK](https://github.com/AbuSufian777/linkshield-bd/releases/latest/download/CatLink-Guard.apk) | JavaScript, HTML, CSS |
+| **[3D ASCII Christmas Tree](https://github.com/AbuSufian777/ascii-christmas-tree)** | [▶ live demo](https://abusufian777.github.io/ascii-christmas-tree/) · Python terminal version in repo | JavaScript, Python |
 
 <img src="assets/divider.gif" width="900" alt="Red wave divider">
 
@@ -65,26 +60,15 @@
 <img src="assets/certs.gif" width="900" alt="7 Certifications: Hugging Face Agents Course Certificate of Excellence, Neo4j Certified Professional, Cisco Ethical Hacker, Fortinet FortiGate 7.6 Operator, Neo4j and Generative AI Certification, IBM AI Fundamentals with SkillsBuild, Cisco Data Science Essentials with Python">
 </p>
 
-<div align="center">
-
-<table align="center" width="90%">
-<thead><tr><th align="center" scope="col">Certification</th><th align="center" scope="col">Issuer</th></tr></thead>
-<tbody>
-<tr><td align="center">Hugging Face Agents Course — Certificate of Excellence</td><td align="center"><a href="https://huggingface.co/Abu-Sufian">Hugging Face</a></td></tr>
-<tr><td align="center">Neo4j Certified Professional</td><td align="center"><a href="https://graphacademy.neo4j.com/">Neo4j</a></td></tr>
-<tr><td align="center">Ethical Hacker</td><td align="center"><a href="https://www.netacad.com/">Cisco</a></td></tr>
-<tr><td align="center">FortiGate 7.6 Operator</td><td align="center"><a href="https://training.fortinet.com/">Fortinet</a></td></tr>
-<tr><td align="center">Neo4j &amp; Generative AI Certification</td><td align="center"><a href="https://graphacademy.neo4j.com/">Neo4j</a></td></tr>
-<tr><td align="center">AI Fundamentals with IBM SkillsBuild</td><td align="center"><a href="https://skillsbuild.org/">IBM</a></td></tr>
-<tr><td align="center">Data Science Essentials with Python</td><td align="center"><a href="https://www.netacad.com/">Cisco</a></td></tr>
-</tbody>
-</table>
-
-</div>
+<p align="center"><sub>Issuers: <a href="https://huggingface.co/Abu-Sufian">Hugging Face</a> · <a href="https://graphacademy.neo4j.com/">Neo4j</a> · <a href="https://www.netacad.com/">Cisco</a> · <a href="https://training.fortinet.com/">Fortinet</a> · <a href="https://skillsbuild.org/">IBM</a></sub></p>
 
 <img src="assets/divider.gif" width="900" alt="Red wave divider">
 
 ## 📊 GitHub Stats
+
+<p align="center">
+<img src="assets/stats-header.gif" width="900" alt="GitHub Stats, Top Languages and Activity Graph">
+</p>
 
 <div align="center">
 
@@ -93,7 +77,6 @@
 
 </div>
 
-### 🧬 Top Languages
 
 <div align="center">
 
@@ -101,9 +84,9 @@
 
 </div>
 
-### 📈 Activity Graph
-
+<p align="center">
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AbuSufian777&bg_color=0D0D0D&color=FF5252&line=FF1744&point=FFFFFF&area=true&hide_border=true" width="900" alt="Abu Sufian's GitHub activity graph — last 31 days">
+</p>
 
 ### 🏆 Trophy Case
 
@@ -115,7 +98,11 @@
 
 ## 📖 Visitor Guestbook
 
-Thanks for visiting! Leave your name in my guestbook so I know you stopped by — your name and the date will be visible to everyone.
+<p align="center">
+<img src="assets/guestbook.gif" width="900" alt="Thanks for visiting — leave your name in the guestbook">
+</p>
+
+<p align="center"><sub>Your name and the date will be visible to everyone.</sub></p>
 
 <div align="center">
 
