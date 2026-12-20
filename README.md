@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="ABU SUFIAN — animated red hero with floating cat, orbiting icons and twinkling contribution squares" src="assets/hero-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/hero-light.svg">
+  <img alt="ABU SUFIAN" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/hero-dark.svg" width="900" height="360">
 </picture>
 
 <div align="center">
@@ -9,9 +9,9 @@
 # Hi, I'm Sufian 👋
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg">
-  <img alt="Animated typing: SYSTEM ONLINE, CSE Student / Open Learner, AI AGI and Cybersecurity" src="assets/typing-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/typing-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/typing-light.svg">
+  <img alt="Animated typing" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/typing-dark.svg" width="900" height="84">
 </picture>
 
 ### 🎓 CSE Student · Open Learner · Dhaka, Bangladesh
@@ -37,25 +37,25 @@
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img alt="Animated red wave divider" src="assets/divider-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider-light.svg">
+  <img alt="Animated red wave divider" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider-dark.svg" width="900" height="44">
 </picture>
 
 ## 🚀 About Me
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/about-terminal-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/about-terminal-light.svg">
-  <img alt="About Me terminal: Abu Sufian, CSE student / Open Learner, Dhaka. SSC 2023 and HSC 2025, GPA 5.00 in both. Learning programming, AI, AGI, cybersecurity and ethical hacking. Mission: Build. Learn. Secure. Repeat." src="assets/about-terminal-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/about-terminal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/about-terminal-light.svg">
+  <img alt="About Me" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/about-terminal-dark.svg" width="100%">
 </picture>
 
 ## 🛠️ Tech Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/marquee-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/marquee-light.svg">
-  <img alt="Scrolling skills: C, Python, C++, JavaScript, HTML5, CSS3, Neo4j, Git, GitHub, AI Agents, Cybersecurity" src="assets/marquee-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/marquee-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/marquee-light.svg">
+  <img alt="Skills" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/marquee-dark.svg" width="900" height="70">
 </picture>
 
 <div align="center">
@@ -77,17 +77,17 @@
 `Artificial Intelligence` · `Generative AI` · `Machine Learning` · `Cybersecurity` · `Ethical Hacking` · `Data Science` · `Problem Solving`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img alt="Animated red wave divider" src="assets/divider-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider-light.svg">
+  <img alt="Animated red wave divider" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider-dark.svg" width="900" height="44">
 </picture>
 
 ## 📌 Featured Projects
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/cards-light.svg">
-  <img alt="Floating project cards: LinkShield BD, 3D ASCII Christmas Tree, GameLoot BD" src="assets/cards-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/cards-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/cards-light.svg">
+  <img alt="Projects" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/cards-dark.svg" width="900" height="232">
 </picture>
 
 | Project | Description | Tech |
@@ -109,20 +109,23 @@
 
 ## 📜 Certifications
 
-| Certification | Issuer |
-|---|---|
-| Hugging Face Agents Course — Certificate of Excellence | [Hugging Face](https://huggingface.co/Abu-Sufian) |
-| Neo4j Certified Professional | [Neo4j](https://graphacademy.neo4j.com/) |
-| Ethical Hacker | [Cisco](https://www.netacad.com/) |
-| FortiGate 7.6 Operator | [Fortinet](https://training.fortinet.com/) |
-| Neo4j & Generative AI Certification | [Neo4j](https://graphacademy.neo4j.com/) |
-| AI Fundamentals with IBM SkillsBuild | [IBM](https://skillsbuild.org/) |
-| Data Science Essentials with Python | [Cisco](https://www.netacad.com/) |
+<table width="100%">
+<thead><tr><th align="left">Certification</th><th align="left">Issuer</th></tr></thead>
+<tbody>
+<tr><td>Hugging Face Agents Course — Certificate of Excellence</td><td><a href="https://huggingface.co/Abu-Sufian">Hugging Face</a></td></tr>
+<tr><td>Neo4j Certified Professional</td><td><a href="https://graphacademy.neo4j.com/">Neo4j</a></td></tr>
+<tr><td>Ethical Hacker</td><td><a href="https://www.netacad.com/">Cisco</a></td></tr>
+<tr><td>FortiGate 7.6 Operator</td><td><a href="https://training.fortinet.com/">Fortinet</a></td></tr>
+<tr><td>Neo4j &amp; Generative AI Certification</td><td><a href="https://graphacademy.neo4j.com/">Neo4j</a></td></tr>
+<tr><td>AI Fundamentals with IBM SkillsBuild</td><td><a href="https://skillsbuild.org/">IBM</a></td></tr>
+<tr><td>Data Science Essentials with Python</td><td><a href="https://www.netacad.com/">Cisco</a></td></tr>
+</tbody>
+</table>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img alt="Animated red wave divider" src="assets/divider-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider-light.svg">
+  <img alt="Animated red wave divider" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider-dark.svg" width="900" height="44">
 </picture>
 
 ## 📊 GitHub Stats
@@ -132,7 +135,6 @@
 ![Abu Sufian's GitHub stats](https://github-readme-stats.vercel.app/api?username=AbuSufian777&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FF1744&text_color=FFFFFF&icon_color=FF5252&ring_color=FF1744)
 ![GitHub Streak](https://streak-stats.demolab.com?user=AbuSufian777&hide_border=true&background=0D0D0D&stroke=FF1744&ring=FF1744&fire=FF5252&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF5252&sideLabels=FFB3C1&dates=FFB3C1)
 
-![Contribution chart](https://ghchart.rshah.org/FF1744/AbuSufian777)
 
 </div>
 
@@ -170,7 +172,7 @@ Paste in a suspicious link and it gives you a risk score from 0–100 with the r
 💻 **[Peek at the code on GitHub](https://github.com/AbuSufian777/linkshield-bd)** — have a read, fork it, or give it a star if it saves you (or your ammu and abbu!) from one dodgy link. That is exactly what it is for. 🛡️
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-  <img alt="Animated red wave footer: Learning every day, building step by step" src="assets/footer-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/footer-light.svg">
+  <img alt="Animated red wave footer: Learning every day, building step by step" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/footer-dark.svg" width="900" height="130">
 </picture>
