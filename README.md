@@ -22,13 +22,13 @@
 
 `> ACCESS GRANTED — Welcome, visitor 👽`
 
-**[01 About](#01--about-me) · [02 Focus](#02--focus-areas) · [03 Projects](#03--featured-projects) · [04 Tech](#04--tech-stack) · [05 Certificates](#05--certifications) · [06 Stats](#06--github-stats) · [07 Guestbook](#07--visitor-guestbook)**
+**[About](#-about-me) · [Focus](#-focus-areas) · [Projects](#-featured-projects) · [Tech](#-tech-stack) · [Certificates](#-certifications) · [Stats](#-github-stats) · [Guestbook](#-visitor-guestbook)**
 
 </div>
 
 <img src="assets/divider.gif" width="900" alt="Red wave divider">
 
-## 01 · 🚀 About Me
+## 🚀 About Me
 
 ```text
 sufian@dhaka:~$ whoami
@@ -41,40 +41,48 @@ CatLink-Guard  ASCII-Christmas-Tree
 
 I build small, useful, open-source tools — and I learn in public, one commit at a time.
 
-## 02 · 🎯 Focus Areas
+## 🎯 Focus Areas
 
-🐱 *White cat on guard. Red-black terminal. Bangla + English, line by line — that is my style.*
+🐱 *White cat on guard. Red-black terminal. Line by line — that is my style.*
 
 `Agentic AI` · `Artificial Intelligence` · `Generative AI` · `Machine Learning` · `Cybersecurity` · `Ethical Hacking` · `Data Science` · `Problem Solving`
 
 <img src="assets/divider.gif" width="900" alt="Red wave divider">
 
-## 03 · 📌 Featured Projects
+## 📌 Featured Projects
 
 <img src="assets/cards.gif" width="900" alt="Featured: CatLink Guard, 3D ASCII Christmas Tree">
 
 | Project | Description | Tech |
 |---|---|---|
-| **[CatLink Guard](https://github.com/AbuSufian777/linkshield-bd)** | Phishing/scam link checker with QR scanning, 8 languages and an Android APK — [▶ live demo](https://abusufian777.github.io/linkshield-bd/) · [⬇ APK](https://github.com/AbuSufian777/linkshield-bd/releases/latest/download/LinkShield-BD.apk) | JavaScript, HTML, CSS |
+| **[CatLink Guard](https://github.com/AbuSufian777/linkshield-bd)** | Phishing/scam link checker with QR scanning, 8 languages and an Android APK — [▶ live demo](https://abusufian777.github.io/linkshield-bd/) · [⬇ APK](https://github.com/AbuSufian777/linkshield-bd/releases/latest/download/CatLink-Guard.apk) | JavaScript, HTML, CSS |
 | **[3D ASCII Christmas Tree](https://github.com/AbuSufian777/ascii-christmas-tree)** | Rotating 3D ASCII Christmas tree in red, white and black — [▶ live demo](https://abusufian777.github.io/ascii-christmas-tree/) plus a Python terminal version | JavaScript, Python |
 
 
 <img src="assets/divider.gif" width="900" alt="Red wave divider">
 
-## 04 · 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-<img src="assets/marquee.gif" width="900" alt="Skills: C, Python, C++, JavaScript, HTML5, CSS3, Neo4j, Git, GitHub, AI Agents, Cybersecurity">
+<img src="assets/marquee.gif" width="900" alt="Skills: HTML5, C, Python, C++, JavaScript, CSS3, Neo4j, Git, GitHub, AI Agents, Cybersecurity">
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=c,py,cpp,js,html,css,git,github,linux&t=dark&perline=9)](https://skillicons.dev)
+[![HTML5](https://skillicons.dev/icons?i=html&t=dark)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![C](https://skillicons.dev/icons?i=c&t=dark)](https://www.open-std.org/jtc1/sc22/wg14/)
+[![Python](https://skillicons.dev/icons?i=py&t=dark)](https://www.python.org/)
+[![C++](https://skillicons.dev/icons?i=cpp&t=dark)](https://www.open-std.org/jtc1/sc22/wg21/)
+[![JavaScript](https://skillicons.dev/icons?i=js&t=dark)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![CSS3](https://skillicons.dev/icons?i=css&t=dark)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![Git](https://skillicons.dev/icons?i=git&t=dark)](https://git-scm.com/)
+[![GitHub](https://skillicons.dev/icons?i=github&t=dark)](https://github.com/)
+[![Linux](https://skillicons.dev/icons?i=linux&t=dark)](https://www.kernel.org/)
 
 </div>
 
-## 05 · 📜 Certifications
+## 📜 Certifications
 
-<details>
-<summary><b>Show my certifications</b></summary>
+
+
 
 <table width="100%">
 <thead><tr><th align="left" scope="col">Certification</th><th align="left" scope="col">Issuer</th></tr></thead>
@@ -89,11 +97,11 @@ I build small, useful, open-source tools — and I learn in public, one commit a
 </tbody>
 </table>
 
-</details>
+
 
 <img src="assets/divider.gif" width="900" alt="Red wave divider">
 
-## 06 · 📊 GitHub Stats
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -122,7 +130,7 @@ I build small, useful, open-source tools — and I learn in public, one commit a
 
 </div>
 
-## 07 · 📖 Visitor Guestbook
+## 📖 Visitor Guestbook
 
 Thanks for visiting! Leave your name in my guestbook so I know you stopped by — your name and the date will be visible to everyone.
 
