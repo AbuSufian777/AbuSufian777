@@ -57,10 +57,14 @@
 ## 📜 Certifications
 
 <p align="center">
-<a href="#-certifications"><img src="assets/certs.gif" width="900" alt="7 Certifications: Hugging Face Agents Course Certificate of Excellence, Neo4j Certified Professional, Cisco Ethical Hacker, Fortinet FortiGate 7.6 Operator, Neo4j and Generative AI Certification, IBM AI Fundamentals with SkillsBuild, Cisco Data Science Essentials with Python"></a>
+<a href="https://huggingface.co/learn/agents-course"><img src="assets/cert-1.gif" width="900" alt="Hugging Face Agents Course — Certificate of Excellence (Hugging Face)"></a><br>
+<a href="https://graphacademy.neo4j.com/courses/neo4j-certification/"><img src="assets/cert-2.gif" width="900" alt="Neo4j Certified Professional (Neo4j)"></a><br>
+<a href="https://www.netacad.com/courses/ethical-hacker"><img src="assets/cert-3.gif" width="900" alt="Ethical Hacker (Cisco)"></a><br>
+<a href="https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator"><img src="assets/cert-4.gif" width="900" alt="FortiGate 7.6 Operator (Fortinet)"></a><br>
+<a href="https://graphacademy.neo4j.com/courses/genai-fundamentals/"><img src="assets/cert-5.gif" width="900" alt="Neo4j and Generative AI Certification (Neo4j)"></a><br>
+<a href="https://www.ibm.com/training/badge/artificial-intelligence-fundamentals"><img src="assets/cert-6.gif" width="900" alt="AI Fundamentals with IBM SkillsBuild (IBM)"></a><br>
+<a href="https://www.netacad.com/courses/data-science-essentials-python"><img src="assets/cert-7.gif" width="900" alt="Data Science Essentials with Python (Cisco)"></a>
 </p>
-
-<p align="center"><sub>Issuers: <a href="https://huggingface.co/Abu-Sufian">Hugging Face</a> · <a href="https://graphacademy.neo4j.com/">Neo4j</a> · <a href="https://www.netacad.com/">Cisco</a> · <a href="https://training.fortinet.com/">Fortinet</a> · <a href="https://skillsbuild.org/">IBM</a></sub></p>
 
 <a href="https://github.com/AbuSufian777"><img src="assets/divider.gif" width="900" alt="Red wave divider"></a>
 
