@@ -1,10 +1,10 @@
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/hero.png?v=20261220c" width="900" alt="ABU SUFIAN — CSE Student, Open Learner, Dhaka. AI, AGI, Cybersecurity. Build, Learn, Secure">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/hero.png?v=20261220d" width="900" alt="ABU SUFIAN — CSE Student, Open Learner, Dhaka. AI, AGI, Cybersecurity. Build, Learn, Secure">
 
 <div align="center">
 
 # Hi, I'm Sufian 👋
 
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/typing.gif?v=20261220c" width="900" alt="SYSTEM ONLINE — CSE Student, Open Learner, AI AGI and Cybersecurity, one commit at a time">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/typing.gif?v=20261220d" width="900" alt="SYSTEM ONLINE — CSE Student, Open Learner, AI AGI and Cybersecurity, one commit at a time">
 
 ### 🎓 CSE Student · Open Learner · Dhaka, Bangladesh
 ### 💻 Aspiring Software Developer · 🤖 AI & AGI · 🛡️ Cybersecurity
@@ -27,7 +27,7 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider.png?v=20261220c" width="900" alt="Red wave divider">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider.png?v=20261220d" width="900" alt="Red wave divider">
 
 ## 🚀 About Me
 
@@ -37,12 +37,12 @@ CSE student · Open Learner · black-cat guardian 🐱
 sufian@dhaka:~$ ./mission
 Build → Learn → Secure → Repeat
 sufian@dhaka:~$ ls projects/
-LinkShield-BD  CodeShikha  GameLoot-BD  ASCII-Christmas-Tree
+LinkShield-BD  ASCII-Christmas-Tree
 ```
 
 ## 🛠️ Tech Stack
 
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/marquee.gif?v=20261220c" width="900" alt="Skills: C, Python, C++, JavaScript, HTML5, CSS3, Neo4j, Git, GitHub, AI Agents, Cybersecurity">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/marquee.gif?v=20261220d" width="900" alt="Skills: C, Python, C++, JavaScript, HTML5, CSS3, Neo4j, Git, GitHub, AI Agents, Cybersecurity">
 
 
 ## 🎯 Focus Areas
@@ -51,30 +51,16 @@ LinkShield-BD  CodeShikha  GameLoot-BD  ASCII-Christmas-Tree
 
 `Artificial Intelligence` · `Generative AI` · `Machine Learning` · `Cybersecurity` · `Ethical Hacking` · `Data Science` · `Problem Solving`
 
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider.png?v=20261220c" width="900" alt="Red wave divider">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider.png?v=20261220d" width="900" alt="Red wave divider">
 
 ## 📌 Featured Projects
 
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/cards.png?v=20261220c" width="900" alt="Featured: CodeShikha, LinkShield BD, 3D ASCII Christmas Tree">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/cards.png?v=20261220d" width="900" alt="Featured: LinkShield BD, 3D ASCII Christmas Tree">
 
 | Project | Description | Tech |
 |---|---|---|
-| [CodeShikha](https://github.com/AbuSufian777/code-shikha) | Learn C, Python, Java, C++ and JavaScript line by line in English + বাংলা — [live app](https://abusufian777.github.io/code-shikha/) · [Android APK](https://github.com/AbuSufian777/code-shikha/releases/latest/download/CodeShikha.apk) (60.9 KB, offline) | JavaScript, PWA, Android |
 | [LinkShield BD](https://github.com/AbuSufian777/linkshield-bd) | Phishing/scam link checker with QR scanning, 8 languages and an Android APK — [live demo](https://abusufian777.github.io/linkshield-bd/) | JavaScript, HTML, CSS |
 | [3D ASCII Christmas Tree](https://github.com/AbuSufian777/ascii-christmas-tree) | Rotating 3D ASCII Christmas tree in red, white and black — [live demo](https://abusufian777.github.io/ascii-christmas-tree/) plus a Python terminal version | JavaScript, Python |
-| [ShieldFlow Agent](https://github.com/AbuSufian777/shieldflow-agent) | n8n scam-link guard, smart appointment reminder and daily digest health-check agent | n8n, JSON |
-| [GameLoot BD](https://github.com/AbuSufian777/gameloot-bd) | Free games tracker | JavaScript |
-| [Sufian All-in-One](https://github.com/AbuSufian777/sufian-all-in-one) | All my mini projects merged into one tabbed app — [live demo](https://abusufian777.github.io/sufian-all-in-one/) | JavaScript |
-| [Memory Card Game](https://github.com/AbuSufian777/memory-card-game) | Memory matching card game — [live demo](https://abusufian777.github.io/memory-card-game/) | JavaScript |
-| [Gift Card Maker](https://github.com/AbuSufian777/gift-card-maker) | Create and customise gift cards in the browser | JavaScript |
-| [Typing Speed Test](https://github.com/AbuSufian777/typing-speed-test) | Measure typing speed and accuracy | Python |
-| [StudyMate — Smart Study Planner](https://github.com/AbuSufian777/studymate-smart-study-planner) | Study planner web app with tasks, Pomodoro timer, progress tracking and dark mode — [live demo](https://abusufian777.github.io/studymate-smart-study-planner/) | HTML · CSS · JavaScript |
-| [Flappy Chicken](https://github.com/AbuSufian777/flappy-chicken-game) | Flappy Bird-style browser game with a chicken, built on Canvas — [live demo](https://abusufian777.github.io/flappy-chicken-game/) | HTML · CSS · JavaScript |
-| [Weather App](https://github.com/AbuSufian777/weather-app) | City weather search — [live demo](https://abusufian777.github.io/weather-app/) | JavaScript |
-| [Student Management System](https://github.com/AbuSufian777/student-management-system) | CLI app to add/view/search/update/delete student records, saved in JSON | Python |
-| [C Programming Practice](https://github.com/AbuSufian777/c-programming-practice) | Functions, loops, arrays and patterns | C |
-| [Python Mini Projects](https://github.com/AbuSufian777/python-mini-projects) | Calculator, guessing game, grade checker, password strength checker | Python |
-| [AI & Cybersecurity Learning](https://github.com/AbuSufian777/ai-cybersecurity-learning) | My roadmap and certifications in AI and cybersecurity | Markdown |
 
 ## 📜 Certifications
 
@@ -96,7 +82,7 @@ LinkShield-BD  CodeShikha  GameLoot-BD  ASCII-Christmas-Tree
 
 </details>
 
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider.png?v=20261220c" width="900" alt="Red wave divider">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider.png?v=20261220d" width="900" alt="Red wave divider">
 
 ## 📊 GitHub Stats
 
@@ -129,4 +115,4 @@ Paste in a suspicious link and it gives you a risk score from 0–100 with the r
 
 💻 **[Peek at the code on GitHub](https://github.com/AbuSufian777/linkshield-bd)** — have a read, fork it, or give it a star if it saves you (or your ammu and abbu!) from one dodgy link. That is exactly what it is for. 🛡️
 
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/footer.png?v=20261220c" width="900" alt="Learning every day, building step by step">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/footer.png?v=20261220d" width="900" alt="Learning every day, building step by step">
