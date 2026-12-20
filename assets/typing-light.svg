@@ -1,14 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="84" viewBox="0 0 900 84">
+<defs><clipPath id="bar"><rect x="70" y="4" width="770" height="76" rx="14"/></clipPath></defs>
 <rect width="900" height="84" rx="18" fill="#fff5f7" stroke="#FF1744" stroke-width="2"/>
-<text x="28" y="53" font-family="monospace" font-size="26" fill="#FF1744" font-weight="bold">&gt;_</text><text x="450" y="52" text-anchor="middle" font-family="monospace" font-size="25" font-weight="bold" fill="#111111" opacity="0">SYSTEM ONLINE — welcome, visitor!
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="66;52;52;40" keyTimes="0;0.12;0.9;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/></text><text x="450" y="52" text-anchor="middle" font-family="monospace" font-size="25" font-weight="bold" fill="#111111" opacity="0">CSE Student / Open Learner
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="3.0s" begin="3.0s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="66;52;52;40" keyTimes="0;0.12;0.9;1" dur="3.0s" begin="3.0s" repeatCount="indefinite"/></text><text x="450" y="52" text-anchor="middle" font-family="monospace" font-size="25" font-weight="bold" fill="#111111" opacity="0">AI, AGI &amp; Cybersecurity explorer
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="3.0s" begin="6.0s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="66;52;52;40" keyTimes="0;0.12;0.9;1" dur="3.0s" begin="6.0s" repeatCount="indefinite"/></text><text x="450" y="52" text-anchor="middle" font-family="monospace" font-size="25" font-weight="bold" fill="#111111" opacity="0">Building the future, one commit at a time
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="3.0s" begin="9.0s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="66;52;52;40" keyTimes="0;0.12;0.9;1" dur="3.0s" begin="9.0s" repeatCount="indefinite"/></text><text x="450" y="52" text-anchor="middle" font-family="monospace" font-size="25" font-weight="bold" fill="#111111" opacity="0">Meow! The cats guard this profile
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="3.0s" begin="12.0s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="66;52;52;40" keyTimes="0;0.12;0.9;1" dur="3.0s" begin="12.0s" repeatCount="indefinite"/></text>
+<text x="28" y="53" font-family="monospace" font-size="26" fill="#FF1744" font-weight="bold">&gt;_</text>
+<g clip-path="url(#bar)"><text x="450" y="52" text-anchor="middle" font-family="monospace" font-size="26" font-weight="bold" fill="#111111" opacity="0">SYSTEM ONLINE — welcome!
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0.0000;0.0167;0.1733;0.1900;1.0000" dur="15s" begin="0s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="62;52;52;42;62" keyTimes="0.0000;0.0167;0.1733;0.1900;1.0000" dur="15s" begin="0s" repeatCount="indefinite"/></text><text x="450" y="52" text-anchor="middle" font-family="monospace" font-size="26" font-weight="bold" fill="#111111" opacity="0">CSE Student · Open Learner
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.2000;0.2167;0.3733;0.3900;1.0000" dur="15s" begin="0s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="62;62;52;52;42;62" keyTimes="0.0000;0.2000;0.2167;0.3733;0.3900;1.0000" dur="15s" begin="0s" repeatCount="indefinite"/></text><text x="450" y="52" text-anchor="middle" font-family="monospace" font-size="26" font-weight="bold" fill="#111111" opacity="0">AI, AGI &amp; Cybersecurity
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.4000;0.4167;0.5733;0.5900;1.0000" dur="15s" begin="0s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="62;62;52;52;42;62" keyTimes="0.0000;0.4000;0.4167;0.5733;0.5900;1.0000" dur="15s" begin="0s" repeatCount="indefinite"/></text><text x="450" y="52" text-anchor="middle" font-family="monospace" font-size="26" font-weight="bold" fill="#111111" opacity="0">One commit at a time
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.6000;0.6167;0.7733;0.7900;1.0000" dur="15s" begin="0s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="62;62;52;52;42;62" keyTimes="0.0000;0.6000;0.6167;0.7733;0.7900;1.0000" dur="15s" begin="0s" repeatCount="indefinite"/></text><text x="450" y="52" text-anchor="middle" font-family="monospace" font-size="26" font-weight="bold" fill="#111111" opacity="0">Meow! Cats guard this profile
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.8000;0.8167;0.9733;0.9900;1.0000" dur="15s" begin="0s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="62;62;52;52;42;62" keyTimes="0.0000;0.8000;0.8167;0.9733;0.9900;1.0000" dur="15s" begin="0s" repeatCount="indefinite"/></text></g>
 <rect x="852" y="30" width="12" height="26" fill="#FF1744"><animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></rect></svg>
