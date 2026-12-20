@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="232" viewBox="0 0 900 232"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="2.6s" repeatCount="indefinite"/>
+        <rect x="18" y="18" width="272" height="196" rx="22" fill="#0d0d0d" stroke="#FF1744" stroke-width="2.5">
+        <animate attributeName="stroke-opacity" values="1;0.4;1" dur="2.0s" repeatCount="indefinite"/></rect>
+        <rect x="18" y="18" width="272" height="10" rx="5" fill="#FF1744"/>
+        <text x="154" y="92" text-anchor="middle" font-size="46">🛡️</text>
+        <text x="154" y="132" text-anchor="middle" font-family="Arial" font-size="24" font-weight="900" fill="#fff">LinkShield BD</text>
+        <text x="154" y="160" text-anchor="middle" font-family="Arial" font-size="16" fill="#ffb3c1">Phishing link checker</text>
+        <text x="154" y="184" text-anchor="middle" font-family="monospace" font-size="14" fill="#ffb3c1">QR · 8 languages · APK</text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="3.1s" repeatCount="indefinite"/>
+        <rect x="314" y="18" width="272" height="196" rx="22" fill="#0d0d0d" stroke="#FF1744" stroke-width="2.5">
+        <animate attributeName="stroke-opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/></rect>
+        <rect x="314" y="18" width="272" height="10" rx="5" fill="#FF1744"/>
+        <text x="450" y="92" text-anchor="middle" font-size="46">🎄</text>
+        <text x="450" y="132" text-anchor="middle" font-family="Arial" font-size="24" font-weight="900" fill="#fff">3D ASCII Tree</text>
+        <text x="450" y="160" text-anchor="middle" font-family="Arial" font-size="16" fill="#ffb3c1">Rotating 3D red tree</text>
+        <text x="450" y="184" text-anchor="middle" font-family="monospace" font-size="14" fill="#ffb3c1">Web demo + Python</text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="3.6s" repeatCount="indefinite"/>
+        <rect x="610" y="18" width="272" height="196" rx="22" fill="#0d0d0d" stroke="#FF1744" stroke-width="2.5">
+        <animate attributeName="stroke-opacity" values="1;0.4;1" dur="2.8s" repeatCount="indefinite"/></rect>
+        <rect x="610" y="18" width="272" height="10" rx="5" fill="#FF1744"/>
+        <text x="746" y="92" text-anchor="middle" font-size="46">🎮</text>
+        <text x="746" y="132" text-anchor="middle" font-family="Arial" font-size="24" font-weight="900" fill="#fff">GameLoot BD</text>
+        <text x="746" y="160" text-anchor="middle" font-family="Arial" font-size="16" fill="#ffb3c1">Free games tracker</text>
+        <text x="746" y="184" text-anchor="middle" font-family="monospace" font-size="14" fill="#ffb3c1">Never miss a drop</text></g></svg>
