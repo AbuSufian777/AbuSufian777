@@ -1,10 +1,10 @@
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/hero.gif" width="900" alt="ABU SUFIAN">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/hero.gif" width="900" alt="ABU SUFIAN — CSE Student, Open Learner, Dhaka. AI, AGI, Cybersecurity. Build, Learn, Secure">
 
 <div align="center">
 
 # Hi, I'm Sufian 👋
 
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/typing.gif" width="900" alt="Animated typing">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/typing.gif" width="900" alt="SYSTEM ONLINE — CSE Student, Open Learner, AI AGI and Cybersecurity, one commit at a time">
 
 ### 🎓 CSE Student · Open Learner · Dhaka, Bangladesh
 ### 💻 Aspiring Software Developer · 🤖 AI & AGI · 🛡️ Cybersecurity
@@ -32,27 +32,23 @@
 
 ## 🚀 About Me
 
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/about-terminal.gif" width="900" alt="About Me">
+```text
+sufian@dhaka:~$ whoami
+CSE student · Open Learner · black-cat guardian 🐱
+sufian@dhaka:~$ ./mission
+Build → Learn → Secure → Repeat
+sufian@dhaka:~$ ls projects/
+LinkShield-BD  CodeShikha  GameLoot-BD  ASCII-Christmas-Tree
+```
 
 ## 🛠️ Tech Stack
 
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/marquee.gif" width="900" alt="Skills">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/marquee.gif" width="900" alt="Skills: C, Python, C++, JavaScript, HTML5, CSS3, Neo4j, Git, GitHub, AI Agents, Cybersecurity">
 
-<div align="center">
-
-![C](https://img.shields.io/badge/C-B71C1C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-B71C1C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white)
-
-![HTML5](https://img.shields.io/badge/HTML5-B71C1C?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-B71C1C?style=for-the-badge&logo=neo4j&logoColor=white)
-![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
 
 ## 🎯 Focus Areas
+
+🐱 *Black cat on guard. Red-black terminal. Bangla + English, line by line — that is my style.*
 
 `Artificial Intelligence` · `Generative AI` · `Machine Learning` · `Cybersecurity` · `Ethical Hacking` · `Data Science` · `Problem Solving`
 
@@ -60,20 +56,22 @@
 
 ## 📌 Featured Projects
 
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/cards.gif" width="900" alt="Projects">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/cards.gif" width="900" alt="Featured: LinkShield BD, 3D ASCII Christmas Tree, GameLoot BD">
 
 | Project | Description | Tech |
 |---|---|---|
+| [CodeShikha](https://github.com/AbuSufian777/code-shikha) | Learn C, Python, Java, C++ and JavaScript line by line in English + বাংলা — [live app](https://abusufian777.github.io/code-shikha/) · [Android APK](https://github.com/AbuSufian777/code-shikha/releases/latest/download/CodeShikha.apk) (60.9 KB, offline) | JavaScript, PWA, Android |
 | [LinkShield BD](https://github.com/AbuSufian777/linkshield-bd) | Phishing/scam link checker with QR scanning, 8 languages and an Android APK — [live demo](https://abusufian777.github.io/linkshield-bd/) | JavaScript, HTML, CSS |
 | [3D ASCII Christmas Tree](https://github.com/AbuSufian777/ascii-christmas-tree) | Rotating 3D ASCII Christmas tree in red, white and black — [live demo](https://abusufian777.github.io/ascii-christmas-tree/) plus a Python terminal version | JavaScript, Python |
 | [ShieldFlow Agent](https://github.com/AbuSufian777/shieldflow-agent) | n8n scam-link guard, smart appointment reminder and daily digest health-check agent | n8n, JSON |
 | [GameLoot BD](https://github.com/AbuSufian777/gameloot-bd) | Free games tracker | JavaScript |
 | [Sufian All-in-One](https://github.com/AbuSufian777/sufian-all-in-one) | All my mini projects merged into one tabbed app — [live demo](https://abusufian777.github.io/sufian-all-in-one/) | JavaScript |
-| [Memory Card Game](https://github.com/AbuSufian777/memory-card-game) | Memory matching card game | JavaScript |
+| [Memory Card Game](https://github.com/AbuSufian777/memory-card-game) | Memory matching card game — [live demo](https://abusufian777.github.io/memory-card-game/) | JavaScript |
 | [Gift Card Maker](https://github.com/AbuSufian777/gift-card-maker) | Create and customise gift cards in the browser | JavaScript |
-| [Typing Speed Test](https://github.com/AbuSufian777/typing-speed-test) | Measure typing speed and accuracy | JavaScript |
-| [StudyMate — Smart Study Planner](https://github.com/AbuSufian777/studymate-smart-study-planner) | Study planner web app with tasks, Pomodoro timer, progress tracking and dark mode | HTML · CSS · JavaScript |
-| [Flappy Chicken](https://github.com/AbuSufian777/flappy-chicken-game) | Flappy Bird-style browser game with a chicken, built on Canvas | HTML · CSS · JavaScript |
+| [Typing Speed Test](https://github.com/AbuSufian777/typing-speed-test) | Measure typing speed and accuracy | Python |
+| [StudyMate — Smart Study Planner](https://github.com/AbuSufian777/studymate-smart-study-planner) | Study planner web app with tasks, Pomodoro timer, progress tracking and dark mode — [live demo](https://abusufian777.github.io/studymate-smart-study-planner/) | HTML · CSS · JavaScript |
+| [Flappy Chicken](https://github.com/AbuSufian777/flappy-chicken-game) | Flappy Bird-style browser game with a chicken, built on Canvas — [live demo](https://abusufian777.github.io/flappy-chicken-game/) | HTML · CSS · JavaScript |
+| [Weather App](https://github.com/AbuSufian777/weather-app) | City weather search — [live demo](https://abusufian777.github.io/weather-app/) | JavaScript |
 | [Student Management System](https://github.com/AbuSufian777/student-management-system) | CLI app to add/view/search/update/delete student records, saved in JSON | Python |
 | [C Programming Practice](https://github.com/AbuSufian777/c-programming-practice) | Functions, loops, arrays and patterns | C |
 | [Python Mini Projects](https://github.com/AbuSufian777/python-mini-projects) | Calculator, guessing game, grade checker, password strength checker | Python |
@@ -82,7 +80,7 @@
 ## 📜 Certifications
 
 <table width="100%">
-<thead><tr><th align="left">Certification</th><th align="left">Issuer</th></tr></thead>
+<thead><tr><th align="left" scope="col">Certification</th><th align="left" scope="col">Issuer</th></tr></thead>
 <tbody>
 <tr><td>Hugging Face Agents Course — Certificate of Excellence</td><td><a href="https://huggingface.co/Abu-Sufian">Hugging Face</a></td></tr>
 <tr><td>Neo4j Certified Professional</td><td><a href="https://graphacademy.neo4j.com/">Neo4j</a></td></tr>
@@ -103,18 +101,6 @@
 ![Abu Sufian's GitHub stats](https://github-readme-stats.vercel.app/api?username=AbuSufian777&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FF1744&text_color=FFFFFF&icon_color=FF5252&ring_color=FF1744)
 ![GitHub Streak](https://streak-stats.demolab.com?user=AbuSufian777&hide_border=true&background=0D0D0D&stroke=FF1744&ring=FF1744&fire=FF5252&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF5252&sideLabels=FFB3C1&dates=FFB3C1)
 
-
-</div>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/output/github-contribution-grid-snake.svg">
-</picture>
 
 </div>
 
