@@ -47,46 +47,40 @@
 | **[CatLink Guard](https://github.com/AbuSufian777/linkshield-bd)** | Phishing/scam link checker with QR scanning, 8 languages and an Android APK — [▶ live demo](https://abusufian777.github.io/linkshield-bd/) · [⬇ APK](https://github.com/AbuSufian777/linkshield-bd/releases/latest/download/CatLink-Guard.apk) | JavaScript, HTML, CSS |
 | **[3D ASCII Christmas Tree](https://github.com/AbuSufian777/ascii-christmas-tree)** | Rotating 3D ASCII Christmas tree in red, white and black — [▶ live demo](https://abusufian777.github.io/ascii-christmas-tree/) plus a Python terminal version | JavaScript, Python |
 
-
 <img src="assets/divider.gif" width="900" alt="Red wave divider">
 
 ## 🛠️ Tech Stack
 
+<p align="center">
 <img src="assets/marquee.gif" width="900" alt="Skills: HTML5, C, Python, C++, JavaScript, CSS3, Neo4j, Git, GitHub, AI Agents, Cybersecurity">
+</p>
 
-<div align="center">
-
-[![HTML5](https://skillicons.dev/icons?i=html&t=dark)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![C](https://skillicons.dev/icons?i=c&t=dark)](https://www.open-std.org/jtc1/sc22/wg14/)
-[![Python](https://skillicons.dev/icons?i=py&t=dark)](https://www.python.org/)
-[![C++](https://skillicons.dev/icons?i=cpp&t=dark)](https://www.open-std.org/jtc1/sc22/wg21/)
-[![JavaScript](https://skillicons.dev/icons?i=js&t=dark)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![CSS3](https://skillicons.dev/icons?i=css&t=dark)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![Git](https://skillicons.dev/icons?i=git&t=dark)](https://git-scm.com/)
-[![GitHub](https://skillicons.dev/icons?i=github&t=dark)](https://github.com/)
-[![Linux](https://skillicons.dev/icons?i=linux&t=dark)](https://www.kernel.org/)
-
-</div>
+<p align="center">
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html&t=dark" width="52" height="52" alt="HTML5"></a> <a href="https://www.open-std.org/jtc1/sc22/wg14/"><img src="https://skillicons.dev/icons?i=c&t=dark" width="52" height="52" alt="C"></a> <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=py&t=dark" width="52" height="52" alt="Python"></a> <a href="https://www.open-std.org/jtc1/sc22/wg21/"><img src="https://skillicons.dev/icons?i=cpp&t=dark" width="52" height="52" alt="C++"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&t=dark" width="52" height="52" alt="JavaScript"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css&t=dark" width="52" height="52" alt="CSS3"></a> <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git&t=dark" width="52" height="52" alt="Git"></a> <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github&t=dark" width="52" height="52" alt="GitHub"></a> <a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux&t=dark" width="52" height="52" alt="Linux"></a>
+</p>
 
 ## 📜 Certifications
 
+<p align="center">
+<img src="assets/certs.gif" width="900" alt="7 Certifications: Hugging Face Agents Course Certificate of Excellence, Neo4j Certified Professional, Cisco Ethical Hacker, Fortinet FortiGate 7.6 Operator, Neo4j and Generative AI Certification, IBM AI Fundamentals with SkillsBuild, Cisco Data Science Essentials with Python">
+</p>
 
+<div align="center">
 
-
-<table width="100%">
-<thead><tr><th align="left" scope="col">Certification</th><th align="left" scope="col">Issuer</th></tr></thead>
+<table align="center" width="90%">
+<thead><tr><th align="center" scope="col">Certification</th><th align="center" scope="col">Issuer</th></tr></thead>
 <tbody>
-<tr><td>Hugging Face Agents Course — Certificate of Excellence</td><td><a href="https://huggingface.co/Abu-Sufian">Hugging Face</a></td></tr>
-<tr><td>Neo4j Certified Professional</td><td><a href="https://graphacademy.neo4j.com/">Neo4j</a></td></tr>
-<tr><td>Ethical Hacker</td><td><a href="https://www.netacad.com/">Cisco</a></td></tr>
-<tr><td>FortiGate 7.6 Operator</td><td><a href="https://training.fortinet.com/">Fortinet</a></td></tr>
-<tr><td>Neo4j &amp; Generative AI Certification</td><td><a href="https://graphacademy.neo4j.com/">Neo4j</a></td></tr>
-<tr><td>AI Fundamentals with IBM SkillsBuild</td><td><a href="https://skillsbuild.org/">IBM</a></td></tr>
-<tr><td>Data Science Essentials with Python</td><td><a href="https://www.netacad.com/">Cisco</a></td></tr>
+<tr><td align="center">Hugging Face Agents Course — Certificate of Excellence</td><td align="center"><a href="https://huggingface.co/Abu-Sufian">Hugging Face</a></td></tr>
+<tr><td align="center">Neo4j Certified Professional</td><td align="center"><a href="https://graphacademy.neo4j.com/">Neo4j</a></td></tr>
+<tr><td align="center">Ethical Hacker</td><td align="center"><a href="https://www.netacad.com/">Cisco</a></td></tr>
+<tr><td align="center">FortiGate 7.6 Operator</td><td align="center"><a href="https://training.fortinet.com/">Fortinet</a></td></tr>
+<tr><td align="center">Neo4j &amp; Generative AI Certification</td><td align="center"><a href="https://graphacademy.neo4j.com/">Neo4j</a></td></tr>
+<tr><td align="center">AI Fundamentals with IBM SkillsBuild</td><td align="center"><a href="https://skillsbuild.org/">IBM</a></td></tr>
+<tr><td align="center">Data Science Essentials with Python</td><td align="center"><a href="https://www.netacad.com/">Cisco</a></td></tr>
 </tbody>
 </table>
 
-
+</div>
 
 <img src="assets/divider.gif" width="900" alt="Red wave divider">
 
