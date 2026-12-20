@@ -1,18 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/hero-light.svg">
-  <img alt="ABU SUFIAN" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/hero-dark.svg" width="900" height="360">
-</picture>
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/hero.gif" width="900" alt="ABU SUFIAN">
 
 <div align="center">
 
 # Hi, I'm Sufian 👋
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/typing-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/typing-light.svg">
-  <img alt="Animated typing" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/typing-dark.svg" width="900" height="84">
-</picture>
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/typing.gif" width="900" alt="Animated typing">
 
 ### 🎓 CSE Student · Open Learner · Dhaka, Bangladesh
 ### 💻 Aspiring Software Developer · 🤖 AI & AGI · 🛡️ Cybersecurity
@@ -36,27 +28,15 @@
 
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider-light.svg">
-  <img alt="Animated red wave divider" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider-dark.svg" width="900" height="44">
-</picture>
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider.gif" width="900" alt="Animated red wave divider">
 
 ## 🚀 About Me
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/about-terminal-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/about-terminal-light.svg">
-  <img alt="About Me" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/about-terminal-dark.svg" width="100%">
-</picture>
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/about-terminal.gif" width="900" alt="About Me">
 
 ## 🛠️ Tech Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/marquee-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/marquee-light.svg">
-  <img alt="Skills" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/marquee-dark.svg" width="900" height="70">
-</picture>
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/marquee.gif" width="900" alt="Skills">
 
 <div align="center">
 
@@ -76,19 +56,11 @@
 
 `Artificial Intelligence` · `Generative AI` · `Machine Learning` · `Cybersecurity` · `Ethical Hacking` · `Data Science` · `Problem Solving`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider-light.svg">
-  <img alt="Animated red wave divider" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider-dark.svg" width="900" height="44">
-</picture>
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider.gif" width="900" alt="Animated red wave divider">
 
 ## 📌 Featured Projects
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/cards-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/cards-light.svg">
-  <img alt="Projects" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/cards-dark.svg" width="900" height="232">
-</picture>
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/cards.gif" width="900" alt="Projects">
 
 | Project | Description | Tech |
 |---|---|---|
@@ -122,11 +94,7 @@
 </tbody>
 </table>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider-light.svg">
-  <img alt="Animated red wave divider" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider-dark.svg" width="900" height="44">
-</picture>
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider.gif" width="900" alt="Animated red wave divider">
 
 ## 📊 GitHub Stats
 
@@ -171,8 +139,4 @@ Paste in a suspicious link and it gives you a risk score from 0–100 with the r
 
 💻 **[Peek at the code on GitHub](https://github.com/AbuSufian777/linkshield-bd)** — have a read, fork it, or give it a star if it saves you (or your ammu and abbu!) from one dodgy link. That is exactly what it is for. 🛡️
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/footer-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/footer-light.svg">
-  <img alt="Animated red wave footer: Learning every day, building step by step" src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/footer-dark.svg" width="900" height="130">
-</picture>
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/footer.gif" width="900" alt="Learning every day, building step by step">
