@@ -65,6 +65,12 @@ I build small, useful, open-source tools — and I learn in public, one commit a
 
 <img src="assets/marquee.gif" width="900" alt="Skills: C, Python, C++, JavaScript, HTML5, CSS3, Neo4j, Git, GitHub, AI Agents, Cybersecurity">
 
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=c,py,cpp,js,html,css,git,github,linux&t=dark&perline=9)](https://skillicons.dev)
+
+</div>
+
 ## 05 · 📜 Certifications
 
 <details>
@@ -93,6 +99,26 @@ I build small, useful, open-source tools — and I learn in public, one commit a
 
 ![Abu Sufian's GitHub stats](https://github-readme-stats.vercel.app/api?username=AbuSufian777&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FF1744&text_color=FFFFFF&icon_color=FF5252&ring_color=FF1744)
 ![GitHub Streak](https://streak-stats.demolab.com?user=AbuSufian777&hide_border=true&background=0D0D0D&stroke=FF1744&ring=FF1744&fire=FF5252&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF5252&sideLabels=FFB3C1&dates=FFB3C1)
+
+</div>
+
+### 🧬 Top Languages
+
+<div align="center">
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=AbuSufian777&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FF1744&text_color=FFFFFF&langs_count=8)
+
+</div>
+
+### 📈 Activity Graph
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AbuSufian777&bg_color=0D0D0D&color=FF5252&line=FF1744&point=FFFFFF&area=true&hide_border=true" width="900" alt="Abu Sufian's GitHub activity graph — last 31 days">
+
+### 🏆 Trophy Case
+
+<div align="center">
+
+[![GitHub Trophies](https://gitshine.com/trophy?username=AbuSufian777&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8)](https://github.com/AbuSufian777)
 
 </div>
 
