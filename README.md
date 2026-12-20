@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# Hi, I'm Sufian 👋
-
 <img src="assets/typing.gif" width="900" alt="SYSTEM ONLINE — CSE Student, Open Learner, AI AGI and Cybersecurity, one commit at a time">
 
-### 🎓 CSE Student · Open Learner · Dhaka, Bangladesh
-### 💻 Aspiring Software Developer · 🤖 Agentic AI & AGI · 🛡️ Cybersecurity
+### 🎓 CSE Student
+### 🌐 Open Learner · 📍 Dhaka, Bangladesh
+### 💻 Aspiring Software Developer
+### 🤖 Agentic AI & AGI · 🛡️ Cybersecurity
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abu--sufian--cse-B71C1C?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abu-sufian-cse/)
 [![GitHub](https://img.shields.io/badge/GitHub-AbuSufian777-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbuSufian777)
@@ -30,22 +30,11 @@
 
 ## 🚀 About Me
 
-```text
-sufian@dhaka:~$ whoami
-CSE student · Open Learner · white-cat guardian 🐱
-sufian@dhaka:~$ ./mission
-Build → Learn → Secure → Repeat
-sufian@dhaka:~$ ls projects/
-CatLink-Guard  ASCII-Christmas-Tree
-```
-
-I build small, useful, open-source tools — and I learn in public, one commit at a time.
+<img src="assets/about.gif" width="900" alt="About Me terminal: CSE student, Open Learner, white-cat guardian. Build, Learn, Secure, Repeat. Projects: CatLink Guard and ASCII Christmas Tree">
 
 ## 🎯 Focus Areas
 
-🐱 *White cat on guard. Red-black terminal. Line by line — that is my style.*
-
-`Agentic AI` · `Artificial Intelligence` · `Generative AI` · `Machine Learning` · `Cybersecurity` · `Ethical Hacking` · `Data Science` · `Problem Solving`
+<img src="assets/focus.gif" width="900" alt="Focus Areas: Agentic AI, Artificial Intelligence, Generative AI, Machine Learning, Cybersecurity, Ethical Hacking, Data Science, Problem Solving">
 
 <img src="assets/divider.gif" width="900" alt="Red wave divider">
 
