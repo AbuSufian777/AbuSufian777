@@ -94,7 +94,7 @@
   <img alt="Featured Projects card assembling itself" src="assets/projects-card-dark.svg" width="100%">
 </picture>
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4cc/512.gif" width="24" height="24"> Featured Projects
+## 📌 Featured Projects
 
 | Project | Description | Tech |
 |---|---|---|
@@ -114,7 +114,7 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4dc/512.gif" width="24" height="24"> Certifications
+## 📜 Certifications
 
 | Certification | Issuer |
 |---|---|
