@@ -1,4 +1,4 @@
-<img src="assets/hero.png" width="900" alt="ABU SUFIAN — CSE Student, Open Learner, Dhaka. AI, AGI, Cybersecurity. Build, Learn, Secure">
+<img src="assets/hero.gif" width="900" alt="ABU SUFIAN — CSE Student, Open Learner, Dhaka. AI, AGI, Cybersecurity. Build, Learn, Secure">
 
 <div align="center">
 
@@ -26,13 +26,13 @@
 
 </div>
 
-<img src="assets/divider.png" width="900" alt="Red wave divider">
+<img src="assets/divider.gif" width="900" alt="Red wave divider">
 
 ## 01 · 🚀 About Me
 
 ```text
 sufian@dhaka:~$ whoami
-CSE student · Open Learner · black-cat guardian 🐱
+CSE student · Open Learner · white-cat guardian 🐱
 sufian@dhaka:~$ ./mission
 Build → Learn → Secure → Repeat
 sufian@dhaka:~$ ls projects/
@@ -43,15 +43,15 @@ I build small, useful, open-source tools — and I learn in public, one commit a
 
 ## 02 · 🎯 Focus Areas
 
-🐱 *Black cat on guard. Red-black terminal. Bangla + English, line by line — that is my style.*
+🐱 *White cat on guard. Red-black terminal. Bangla + English, line by line — that is my style.*
 
 `Agentic AI` · `Artificial Intelligence` · `Generative AI` · `Machine Learning` · `Cybersecurity` · `Ethical Hacking` · `Data Science` · `Problem Solving`
 
-<img src="assets/divider.png" width="900" alt="Red wave divider">
+<img src="assets/divider.gif" width="900" alt="Red wave divider">
 
 ## 03 · 📌 Featured Projects
 
-<img src="assets/cards.png" width="900" alt="Featured: CatLink Guard, 3D ASCII Christmas Tree">
+<img src="assets/cards.gif" width="900" alt="Featured: CatLink Guard, 3D ASCII Christmas Tree">
 
 | Project | Description | Tech |
 |---|---|---|
@@ -59,7 +59,7 @@ I build small, useful, open-source tools — and I learn in public, one commit a
 | **[3D ASCII Christmas Tree](https://github.com/AbuSufian777/ascii-christmas-tree)** | Rotating 3D ASCII Christmas tree in red, white and black — [▶ live demo](https://abusufian777.github.io/ascii-christmas-tree/) plus a Python terminal version | JavaScript, Python |
 
 
-<img src="assets/divider.png" width="900" alt="Red wave divider">
+<img src="assets/divider.gif" width="900" alt="Red wave divider">
 
 ## 04 · 🛠️ Tech Stack
 
@@ -85,7 +85,7 @@ I build small, useful, open-source tools — and I learn in public, one commit a
 
 </details>
 
-<img src="assets/divider.png" width="900" alt="Red wave divider">
+<img src="assets/divider.gif" width="900" alt="Red wave divider">
 
 ## 06 · 📊 GitHub Stats
 
@@ -107,4 +107,4 @@ Thanks for visiting! Leave your name in my guestbook so I know you stopped by �
 
 </div>
 
-<img src="assets/footer.png" width="900" alt="Learning every day, building step by step">
+<img src="assets/footer.gif" width="900" alt="Learning every day, building step by step">
