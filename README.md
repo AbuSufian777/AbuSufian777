@@ -1,10 +1,10 @@
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/hero.gif" width="900" alt="ABU SUFIAN — CSE Student, Open Learner, Dhaka. AI, AGI, Cybersecurity. Build, Learn, Secure">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/hero.gif?v=20261220b" width="900" alt="ABU SUFIAN — CSE Student, Open Learner, Dhaka. AI, AGI, Cybersecurity. Build, Learn, Secure">
 
 <div align="center">
 
 # Hi, I'm Sufian 👋
 
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/typing.gif" width="900" alt="SYSTEM ONLINE — CSE Student, Open Learner, AI AGI and Cybersecurity, one commit at a time">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/typing.gif?v=20261220b" width="900" alt="SYSTEM ONLINE — CSE Student, Open Learner, AI AGI and Cybersecurity, one commit at a time">
 
 ### 🎓 CSE Student · Open Learner · Dhaka, Bangladesh
 ### 💻 Aspiring Software Developer · 🤖 AI & AGI · 🛡️ Cybersecurity
@@ -28,7 +28,7 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider.gif" width="900" alt="Animated red wave divider">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider.gif?v=20261220b" width="900" alt="Animated red wave divider">
 
 ## 🚀 About Me
 
@@ -43,7 +43,7 @@ LinkShield-BD  CodeShikha  GameLoot-BD  ASCII-Christmas-Tree
 
 ## 🛠️ Tech Stack
 
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/marquee.gif" width="900" alt="Skills: C, Python, C++, JavaScript, HTML5, CSS3, Neo4j, Git, GitHub, AI Agents, Cybersecurity">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/marquee.gif?v=20261220b" width="900" alt="Skills: C, Python, C++, JavaScript, HTML5, CSS3, Neo4j, Git, GitHub, AI Agents, Cybersecurity">
 
 
 ## 🎯 Focus Areas
@@ -52,11 +52,11 @@ LinkShield-BD  CodeShikha  GameLoot-BD  ASCII-Christmas-Tree
 
 `Artificial Intelligence` · `Generative AI` · `Machine Learning` · `Cybersecurity` · `Ethical Hacking` · `Data Science` · `Problem Solving`
 
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider.gif" width="900" alt="Animated red wave divider">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider.gif?v=20261220b" width="900" alt="Animated red wave divider">
 
 ## 📌 Featured Projects
 
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/cards.gif" width="900" alt="Featured: LinkShield BD, 3D ASCII Christmas Tree, GameLoot BD">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/cards.gif?v=20261220b" width="900" alt="Featured: LinkShield BD, 3D ASCII Christmas Tree, GameLoot BD">
 
 | Project | Description | Tech |
 |---|---|---|
@@ -92,7 +92,7 @@ LinkShield-BD  CodeShikha  GameLoot-BD  ASCII-Christmas-Tree
 </tbody>
 </table>
 
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider.gif" width="900" alt="Animated red wave divider">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/divider.gif?v=20261220b" width="900" alt="Animated red wave divider">
 
 ## 📊 GitHub Stats
 
@@ -125,4 +125,4 @@ Paste in a suspicious link and it gives you a risk score from 0–100 with the r
 
 💻 **[Peek at the code on GitHub](https://github.com/AbuSufian777/linkshield-bd)** — have a read, fork it, or give it a star if it saves you (or your ammu and abbu!) from one dodgy link. That is exactly what it is for. 🛡️
 
-<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/footer.gif" width="900" alt="Learning every day, building step by step">
+<img src="https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/footer.gif?v=20261220b" width="900" alt="Learning every day, building step by step">
