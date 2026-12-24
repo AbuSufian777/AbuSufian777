@@ -68,7 +68,7 @@
 
 <a href="https://github.com/AbuSufian777"><img src="assets/divider.gif" width="900" alt="Red wave divider"></a>
 
-## 📊 GitHub Stats
+<p align="center">   <a href="https://learn.microsoft.com/en-us/credentials/applied-skills/implement-a-real-time-intelligence-solution-with-microsoft-fabric/?wt.mc_id=studentamb_706373"><img src="https://img.shields.io/badge/Microsoft%20Applied%20Skills-Real--Time%20Intelligence%20with%20Microsoft%20Fabric%20%E2%80%94%2094%25%20(24%20Dec%202026)-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Applied Skills: Implement a Real-Time Intelligence solution with Microsoft Fabric — passed 94% on 24 Dec 2026 (Microsoft)"></a> </p>  
 
 <p align="center">
 <a href="#-github-stats"><img src="assets/stats-header.gif" width="900" alt="GitHub Stats, Top Languages and Activity Graph"></a>
