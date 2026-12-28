@@ -132,7 +132,7 @@ Tap a certificate name or image to open its course or credential page.
 
 A Neo4j AuraDB Free knowledge graph for exploring how threat actors, campaigns, malware, vulnerabilities, attack techniques, indicators, assets, organizations, mitigations, and AI detection models connect. It supports risk scoring, confidence scores, timeline properties, AI detection, mitigation coverage, and attack-path analysis.
 
-- **Graph size:** 63 nodes and 92 relationships
+- **Graph size:** 63 nodes and 93 relationships
 - **Schema:** 10 node types and 12 relationship patterns
 - **Node types:** ThreatActor, Campaign, Malware, Vulnerability, AttackTechnique, Indicator, Asset, Organization, Mitigation, AIDetectionModel
 - **Key relationships:** RUNS, TARGETS, USES, EXPLOITS, AFFECTS, USES_TECHNIQUE, INDICATES, DETECTS, MITIGATES, OWNS
