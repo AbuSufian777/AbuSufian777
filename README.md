@@ -125,3 +125,29 @@ Tap a certificate name or image to open its course or credential page.
 [![Learning every day, building step by step](https://raw.githubusercontent.com/AbuSufian777/AbuSufian777/main/assets/footer.gif)](https://github.com/AbuSufian777)
 
 **Learning every day, building step by step.** 🐱
+
+---
+
+## CyberThreatIntel-KG — Cybersecurity Knowledge Graph
+
+A Neo4j AuraDB Free knowledge graph for exploring how threat actors, campaigns, malware, vulnerabilities, attack techniques, indicators, assets, organizations, mitigations, and AI detection models connect. It supports risk scoring, confidence scores, timeline properties, AI detection, mitigation coverage, and attack-path analysis.
+
+- **Graph size:** 63 nodes and 92 relationships
+- **Schema:** 10 node types and 12 relationship patterns
+- **Node types:** ThreatActor, Campaign, Malware, Vulnerability, AttackTechnique, Indicator, Asset, Organization, Mitigation, AIDetectionModel
+- **Key relationships:** RUNS, TARGETS, USES, EXPLOITS, AFFECTS, USES_TECHNIQUE, INDICATES, DETECTS, MITIGATES, OWNS
+- **Highlights:** riskScore and severity properties, AI detection models including a graph neural network concept, and Cypher attack-path queries
+- **Data note:** all entities are fictional demo data created for learning and portfolio demonstration
+- **Platform:** Neo4j AuraDB Free with Document Intelligence graph modelling and Cypher queries
+
+Sample Cypher attack-path query:
+
+```cypher
+MATCH (actor:ThreatActor)-[:RUNS]->(campaign:Campaign)-[:TARGETS]->(org:Organization),
+      (actor)-[:USES]->(malware:Malware)-[:EXPLOITS]->(vuln:Vulnerability)-[:AFFECTS]->(asset:Asset)
+RETURN actor.name AS actor, campaign.name AS campaign, org.name AS target,
+       malware.name AS malware, vuln.cveId AS vulnerability,
+       asset.name AS asset, asset.riskScore AS assetRisk
+ORDER BY assetRisk DESC
+LIMIT 10
+```
